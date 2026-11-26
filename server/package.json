@@ -1,0 +1,26 @@
+{
+  "name": "priced-in-server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Hears predictions, finds the Polymarket market on them, and sends a card to Even G2.",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "eval": "tsx src/eval.ts"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.13",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

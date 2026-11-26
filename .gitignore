@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+server/data/
+*.ehpk
+.DS_Store
+.env.bak
+*.bak
+.checksums.md5

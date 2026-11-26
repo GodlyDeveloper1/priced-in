@@ -1,0 +1,590 @@
+[
+  {
+    "kind": "predict",
+    "sentence": "Bitcoin is going to be above a hundred and fifty thousand dollars by the end of the year.",
+    "claims": [
+      "Bitcoin will exceed $150,000 by December 31, 2026"
+    ],
+    "nearMiss": "",
+    "cards": [
+      {
+        "id": "573656-mwxt86mg",
+        "claim": "Bitcoin will exceed $150,000 by December 31, 2026",
+        "question": "Will Bitcoin hit $150k by December 31, 2026?",
+        "side": "YES",
+        "odds": 0.0115,
+        "volume": 2913225.675903,
+        "change24h": -0.001,
+        "endDate": "2027-01-01T05:00:00Z",
+        "marketId": "573656",
+        "url": "https://polymarket.com/event/when-will-bitcoin-hit-150k",
+        "confidence": 0.97,
+        "at": "2026-11-26T17:11:59.368Z",
+        "history": []
+      }
+    ],
+    "ms": 3240
+  },
+  {
+    "kind": "predict",
+    "sentence": "Bitcoin will drop below sixty thousand before January, trust me.",
+    "claims": [
+      "Bitcoin will drop below $60,000 before January 2027"
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 2808
+  },
+  {
+    "kind": "predict",
+    "sentence": "Ethereum will be above ten thousand dollars by the end of 2027.",
+    "claims": [
+      "Ethereum will exceed $10,000 by Dec 31, 2027."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 2610
+  },
+  {
+    "kind": "predict",
+    "sentence": "Solana is going to flip Ethereum this cycle.",
+    "claims": [
+      "Solana will surpass Ethereum in market cap this cycle"
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 3091
+  },
+  {
+    "kind": "predict",
+    "sentence": "The Fed is cutting rates again in December, I'm sure of it.",
+    "claims": [
+      "The Federal Reserve will cut rates in December 2026."
+    ],
+    "nearMiss": "",
+    "cards": [
+      {
+        "id": "1439555-mwxt8fff",
+        "claim": "The Federal Reserve will cut rates in December 2026.",
+        "question": "Fed rate cut by December 2026 meeting?",
+        "side": "YES",
+        "odds": 0.0065,
+        "volume": 517869.0136960001,
+        "change24h": -0.0015,
+        "endDate": "2027-01-29T04:59:00Z",
+        "marketId": "1439555",
+        "url": "https://polymarket.com/event/fed-rate-cut-by-629",
+        "confidence": 0.97,
+        "at": "2026-11-26T17:12:10.779Z",
+        "history": []
+      }
+    ],
+    "ms": 2899
+  },
+  {
+    "kind": "predict",
+    "sentence": "There's no way the US goes into a recession next year.",
+    "claims": [
+      "The United States will not experience a recession in 2027"
+    ],
+    "nearMiss": "",
+    "cards": [
+      {
+        "id": "3407418-mwxt8haz",
+        "claim": "The United States will not experience a recession in 2027",
+        "question": "US recession by end of 2027?",
+        "side": "NO",
+        "odds": 0.645,
+        "volume": 39901.074586,
+        "change24h": null,
+        "endDate": "2027-12-31T23:59:00Z",
+        "marketId": "3407418",
+        "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
+        "confidence": 0.97,
+        "at": "2026-11-26T17:12:13.211Z",
+        "history": []
+      }
+    ],
+    "ms": 2431
+  },
+  {
+    "kind": "predict",
+    "sentence": "Inflation will be back under two percent next year.",
+    "claims": [
+      "Inflation will be back under two percent next year."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 2778
+  },
+  {
+    "kind": "predict",
+    "sentence": "The S&P 500 ends the year above seven thousand.",
+    "claims": [
+      "S&P 500 ends 2026 above 7,000"
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 12072
+  },
+  {
+    "kind": "predict",
+    "sentence": "Gold will break five thousand dollars an ounce next year.",
+    "claims": [
+      "Gold will break $5,000 per ounce in 2027."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 12798
+  },
+  {
+    "kind": "predict",
+    "sentence": "Oil is going to drop below fifty dollars a barrel next year.",
+    "claims": [
+      "Oil price will fall below $50 per barrel in 2027."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 7891
+  },
+  {
+    "kind": "predict",
+    "sentence": "Nvidia will be the first company worth ten trillion dollars.",
+    "claims": [
+      "Nvidia will become the first $10 trillion valued company."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 13000
+  },
+  {
+    "kind": "predict",
+    "sentence": "Tesla stock will hit a thousand dollars next year.",
+    "claims": [
+      "Tesla stock will reach $1,000 within 2027."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 7628
+  },
+  {
+    "kind": "predict",
+    "sentence": "Elon Musk will step down as Tesla CEO next year.",
+    "claims": [
+      "Elon Musk will step down as Tesla CEO in 2027."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 11569
+  },
+  {
+    "kind": "predict",
+    "sentence": "Anthropic is going to IPO next year.",
+    "claims": [
+      "Anthropic will IPO in 2027"
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 9841
+  },
+  {
+    "kind": "predict",
+    "sentence": "OpenAI will release GPT-6 before the summer.",
+    "claims": [
+      "OpenAI will release GPT-6 before the summer."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 8579
+  },
+  {
+    "kind": "predict",
+    "sentence": "Apple will release a foldable iPhone in 2027.",
+    "claims": [
+      "Apple will release a foldable iPhone in 2027."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 11220
+  },
+  {
+    "kind": "predict",
+    "sentence": "SpaceX will land people on Mars before 2030.",
+    "claims": [
+      "SpaceX will land humans on Mars before 2030"
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 12081
+  },
+  {
+    "kind": "predict",
+    "sentence": "Next year will be the hottest year on record.",
+    "claims": [
+      "2027 will be the hottest year on record."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 9098
+  },
+  {
+    "kind": "predict",
+    "sentence": "Russia and Ukraine will sign a ceasefire before next summer.",
+    "claims": [
+      "Russia and Ukraine will sign a ceasefire before next summer"
+    ],
+    "nearMiss": "",
+    "cards": [
+      {
+        "id": "4338136-mwxtb969",
+        "claim": "Russia and Ukraine will sign a ceasefire before next summer",
+        "question": "Russia x Ukraine ceasefire agreement by May 31, 2027?",
+        "side": "YES",
+        "odds": 0.545,
+        "volume": 246282.63747800002,
+        "change24h": 0.02,
+        "endDate": "2027-06-01T03:59:00Z",
+        "marketId": "4338136",
+        "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
+        "confidence": 0.85,
+        "at": "2026-11-26T17:14:22.641Z",
+        "history": []
+      }
+    ],
+    "ms": 10871
+  },
+  {
+    "kind": "predict",
+    "sentence": "China will invade Taiwan before 2028.",
+    "claims": [
+      "China will invade Taiwan before 2028"
+    ],
+    "nearMiss": "",
+    "cards": [
+      {
+        "id": "1633611-mwxtbhr4",
+        "claim": "China will invade Taiwan before 2028",
+        "question": "Will China invade Taiwan by December 31, 2027?",
+        "side": "YES",
+        "odds": 0.085,
+        "volume": 4081745.3457690007,
+        "change24h": null,
+        "endDate": "2028-01-01T04:59:00Z",
+        "marketId": "1633611",
+        "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
+        "confidence": 0.97,
+        "at": "2026-11-26T17:14:33.760Z",
+        "history": []
+      }
+    ],
+    "ms": 11119
+  },
+  {
+    "kind": "predict",
+    "sentence": "Donald Trump will meet Kim Jong Un again next year.",
+    "claims": [
+      "Donald Trump will meet Kim Jong Un again in 2027."
+    ],
+    "nearMiss": "",
+    "cards": [
+      {
+        "id": "6946450-mwxtbra5",
+        "claim": "Donald Trump will meet Kim Jong Un again in 2027.",
+        "question": "Trump meets with Kim Jong Un by December 31, 2027?",
+        "side": "YES",
+        "odds": 0.355,
+        "volume": 927.0460680000001,
+        "change24h": -0.01,
+        "endDate": "2028-01-01T04:59:00Z",
+        "marketId": "6946450",
+        "url": "https://polymarket.com/event/trump-meets-with-kim-jong-un-by",
+        "confidence": 0.9,
+        "at": "2026-11-26T17:14:46.109Z",
+        "history": []
+      }
+    ],
+    "ms": 12349
+  },
+  {
+    "kind": "predict",
+    "sentence": "Real Madrid are winning the Champions League this season.",
+    "claims": [
+      "Real Madrid will win the Champions League 2026-27 season"
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 11372
+  },
+  {
+    "kind": "predict",
+    "sentence": "Arsenal will finally win the Premier League this season.",
+    "claims": [
+      "Arsenal will win the Premier League this season"
+    ],
+    "nearMiss": "",
+    "cards": [
+      {
+        "id": "2771324-mwxtc5yt",
+        "claim": "Arsenal will win the Premier League this season",
+        "question": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
+        "side": "YES",
+        "odds": 0.735,
+        "volume": 1457335.1207470004,
+        "change24h": null,
+        "endDate": "2027-05-30T23:59:00Z",
+        "marketId": "2771324",
+        "url": "https://polymarket.com/event/epl-2027-champion-20260701200428749",
+        "confidence": 0.99,
+        "at": "2026-11-26T17:15:05.141Z",
+        "history": []
+      }
+    ],
+    "ms": 7660
+  },
+  {
+    "kind": "predict",
+    "sentence": "The Chiefs are winning the Super Bowl again.",
+    "claims": [
+      "The Chiefs will win the Super Bowl."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 9927
+  },
+  {
+    "kind": "predict",
+    "sentence": "The Lakers aren't making the playoffs this season.",
+    "claims": [
+      "The Lakers will not make the playoffs this season."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 9521
+  },
+  {
+    "kind": "predict",
+    "sentence": "Messi will play in the 2030 World Cup.",
+    "claims": [
+      "Lionel Messi will play in the 2030 FIFA World Cup"
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 7329
+  },
+  {
+    "kind": "predict",
+    "sentence": "Taylor Swift is going to win Album of the Year at the next Grammys.",
+    "claims": [
+      "Taylor Swift will win Album of the Year at the next Grammys."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 9373
+  },
+  {
+    "kind": "predict",
+    "sentence": "Ethereum will flip Bitcoin in market cap, mark my words.",
+    "claims": [
+      "Ethereum will surpass Bitcoin in market capitalization"
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 14429
+  },
+  {
+    "kind": "predict",
+    "sentence": "The next James Bond actor will be announced before the end of next year.",
+    "claims": [
+      "Next James Bond actor announced before end of 2027."
+    ],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 6760
+  },
+  {
+    "kind": "predict",
+    "sentence": "A Democrat will win the 2028 presidential election.",
+    "claims": [
+      "A Democrat will win the 2028 presidential election."
+    ],
+    "nearMiss": "",
+    "cards": [
+      {
+        "id": "565065-mwxtdn7z",
+        "claim": "A Democrat will win the 2028 presidential election.",
+        "question": "Will the Democrats win the 2028 US Presidential Election?",
+        "side": "YES",
+        "odds": 0.675,
+        "volume": 1642786.668442,
+        "change24h": null,
+        "endDate": "2028-11-08T04:59:00Z",
+        "marketId": "565065",
+        "url": "https://polymarket.com/event/which-party-wins-2028-us-presidential-election",
+        "confidence": 0.98,
+        "at": "2026-11-26T17:16:14.159Z",
+        "history": []
+      }
+    ],
+    "ms": 11679
+  },
+  {
+    "kind": "silent",
+    "sentence": "I think Bitcoin is a really interesting technology.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 2860
+  },
+  {
+    "kind": "silent",
+    "sentence": "Bitcoin went up four percent yesterday.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 409
+  },
+  {
+    "kind": "silent",
+    "sentence": "I'm going to the gym tomorrow morning.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 4290
+  },
+  {
+    "kind": "silent",
+    "sentence": "Do you think the Fed will cut rates?",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 2360
+  },
+  {
+    "kind": "silent",
+    "sentence": "The Lakers played terribly last night.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 2779
+  },
+  {
+    "kind": "silent",
+    "sentence": "Ethereum is my favourite blockchain.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 2840
+  },
+  {
+    "kind": "silent",
+    "sentence": "We should grab lunch at noon.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 3093
+  },
+  {
+    "kind": "silent",
+    "sentence": "The World Cup final this summer was incredible.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 1798
+  },
+  {
+    "kind": "silent",
+    "sentence": "I hope it doesn't rain on my birthday.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 460
+  },
+  {
+    "kind": "silent",
+    "sentence": "Apple makes the best laptops.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 3808
+  },
+  {
+    "kind": "silent",
+    "sentence": "Inflation was three percent last month.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 590
+  },
+  {
+    "kind": "silent",
+    "sentence": "I'll send you the slides tonight.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 810
+  },
+  {
+    "kind": "silent",
+    "sentence": "Tesla released a new software update last week.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 360
+  },
+  {
+    "kind": "silent",
+    "sentence": "Our startup will hit ten thousand users by March.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 2720
+  },
+  {
+    "kind": "silent",
+    "sentence": "My brother thinks the Chiefs are overrated.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 411
+  },
+  {
+    "kind": "silent",
+    "sentence": "That movie was way too long.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 360
+  },
+  {
+    "kind": "silent",
+    "sentence": "SpaceX launched another Starship yesterday.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 2829
+  },
+  {
+    "kind": "silent",
+    "sentence": "I'm definitely going to finish this project by Friday.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 370
+  },
+  {
+    "kind": "silent",
+    "sentence": "Stocks are risky, you should diversify.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 430
+  },
+  {
+    "kind": "silent",
+    "sentence": "Gold has been rising all year.",
+    "claims": [],
+    "nearMiss": "",
+    "cards": [],
+    "ms": 3930
+  }
+]
