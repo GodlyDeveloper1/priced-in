@@ -4,7 +4,7 @@
 Priced In
 
 ## One-liner
-The tool every Polymarket user wants. Polymarket in your line of sight: the moment anyone makes a prediction, in the room or in your Telegram group, Even G2 shows you what the market says it's worth.
+The tool every Polymarket user needs. Polymarket in your line of sight: the moment anyone makes a prediction, in the room or in your Telegram group, Even G2 shows you what the market says it's worth.
 
 ## Tracks
 - Main: 02 · Crypto & DeFi (Polymarket)
@@ -12,30 +12,30 @@ The tool every Polymarket user wants. Polymarket in your line of sight: the mome
 - Also entering: Best Telegram integration
 
 ## Demo
-Video: <YouTube link>
+Video: https://youtu.be/2tVU4SyS8T8?si=e5OlQ-laSpo1GJQ6
 Code: https://github.com/GodlyDeveloper1/priced-in
 
 ## The pitch
 If you trade on Polymarket, you already think in odds. Someone says "Bitcoin's hitting 150k this year" and your first thought is *what's it trading at?* Right now, answering that means breaking eye contact, unlocking your phone, opening the app and searching, so most of the time you don't. The edge is in the conversation, and the market is in your pocket.
 
-Priced In closes that gap. It listens for predictions, finds the Polymarket market that settles them, works out which side the speaker took, and puts the price in front of your eyes before they've finished their sentence. No tapping, no searching, no phone.
+Priced In closes that gap. It listens for predictions, finds the Polymarket market that settles them, works out which side the speaker took, and puts the price in front of your eyes before they've finished their sentence. One tap to listen. No searching, no phone.
 
 It turns every conversation into a market feed:
 - **At dinner, on a podcast, in a meeting:** hear a call, see the odds, the 7-day trend and the volume behind it.
 - **In your Telegram groups:** the Priced In bot replies to every prediction with its price, keeps a receipt, and `/receipts` ranks who's actually been right. Your loudest friend finally has a track record.
 - **When you agree (or don't):** tap or nod for a paper bet on that side, or hold to share the card to your group. One gesture from hearing a take to having a position on it.
 
-This is the tool every Polymarket user wants, because it solves two problems they all have: noticing the markets that matter to the people around them, and keeping score of the calls they hear. Priced In does both without you lifting a finger.
+This is the tool every Polymarket user wants, because it solves two problems they all have: noticing the markets that matter to the people around them, and keeping score of the calls they hear. Priced In does both with a single tap.
 
 ## Who it's for
 Polymarket traders first: people who want to know the price of every bold claim they hear, and who live in crypto, sports and politics group chats where those claims fly all day. Then everyone who's ever said "I bet you're wrong": journalists, podcast listeners, fantasy-league rivals, and any group chat that needs a referee.
 
 ## Everything Polymarket prices
-Not just crypto. In testing it priced the Fed, recessions, ceasefires, the 2028 election, the Premier League, the Champions League, the Super Bowl, the NBA playoffs and the Grammys. If Polymarket has a market for it, Priced In can hear it.
+Not just crypto. In testing it priced the Fed, recessions, a China–Taiwan invasion, a Trump–Kim meeting, the 2028 election, the Premier League, the Champions League, the Super Bowl, the NBA playoffs and the Grammys. If Polymarket has a market for it, Priced In can hear it.
 
 ## How it works
-1. The G2 microphone streams to a small server that cuts speech into sentences and transcribes them (Whisper).
-2. A language model picks out claims about the future that a market could settle, and ignores the past, opinions, questions and personal plans.
+1. After a tap, the G2 microphone streams for 30 seconds to a small server that cuts speech into sentences and transcribes them (Whisper).
+2. A language model picks out claims about the future that a market could settle. It ignores the past, opinions, questions and personal plans, and drops sarcasm and jokes.
 3. Polymarket's public search returns candidate markets, ranked by how well they fit the claim. A second model call judges which one settles the exact claim and whether the speaker is on YES or NO.
 4. Only a confident match becomes a card. When nothing matches, the glasses say "No market for this yet." When nobody's predicting, they stay quiet.
 5. On the glasses: a gauge with the odds, a 7-day price chart, volume, end date and who made the call. Tap or nod for a $10 paper bet, hold to share to Telegram, swipe through earlier cards.

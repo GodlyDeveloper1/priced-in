@@ -1,6 +1,6 @@
 # Priced In accuracy report
 
-Run on 2026-11-28 10:28 UTC with `openai/gpt-oss-120b`, confidence bar 0.7. Typed sentences, so speech-to-text errors are not included.
+Run on 2026-11-28 12:42 UTC with `openai/gpt-oss-120b`, confidence bar 0.7. Typed sentences, so speech-to-text errors are not included.
 
 ## Summary
 
