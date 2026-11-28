@@ -21,12 +21,12 @@ import {
   type EvenAppBridge,
 } from '@evenrealities/even_hub_sdk'
 import type { Card } from '../../../shared/card.ts'
-import { cardScreen, glassesCard, LINE, listeningScreen, listeningScreenText, wrap, type ScreenText } from '../../../shared/format.ts'
+import { cardScreen, glassesCard, LINE, LISTEN_SECONDS, listeningScreen, listeningScreenText, wrap, type ScreenText } from '../../../shared/format.ts'
 import { drawChart, drawCheck, drawConfirm, drawListening, drawMark, drawNoMarket, drawOdds, IMG_H, IMG_W } from './draw.ts'
 
 export type View =
   | { kind: 'card'; card: Card; index: number; total: number }
-  | { kind: 'listening'; paused: boolean; heard: string; cards: number }
+  | { kind: 'listening'; paused: boolean; heard: string; cards: number; secondsLeft: number | null }
   | { kind: 'confirm'; title: string; detail: string; claim?: string }
   | { kind: 'calibrate' }
   | { kind: 'nomarket'; claim: string }
@@ -200,7 +200,7 @@ export class GlassScreen {
           view.kind === 'card'
             ? glassesCard(view.card, { index: view.index, total: view.total })
             : view.kind === 'listening'
-              ? listeningScreen(view.paused, view.heard)
+              ? listeningScreen(view.paused, view.heard, view.secondsLeft)
               : view.kind === 'confirm'
                 ? `${view.title}\n\n${view.detail}`
                 : view.kind === 'nomarket'
@@ -220,11 +220,15 @@ export class GlassScreen {
         this.texts = cardScreen(c, { index: view.index, total: view.total })
         break
       }
-      case 'listening':
+      case 'listening': {
         this.left.set('mark', drawMark)
-        this.right.set(`listen:${view.paused}`, () => drawListening(view.paused))
-        this.texts = listeningScreenText(view.paused, view.heard, view.cards)
+        // The countdown ring redraws every 5 seconds; the text counts every second.
+        const left = view.secondsLeft
+        const ring = left === null || view.paused ? null : Math.ceil(left / 5) * 5
+        this.right.set(`listen:${view.paused}:${ring}`, () => drawListening(view.paused, ring, LISTEN_SECONDS))
+        this.texts = listeningScreenText(view.paused, view.heard, view.cards, left)
         break
+      }
       case 'confirm':
         this.left.set('check', drawCheck)
         this.right.set(`confirm:${view.title}:${view.detail}`, () => drawConfirm(view.title, view.detail))
@@ -237,7 +241,7 @@ export class GlassScreen {
         break
       case 'calibrate':
         this.left.set('mark', drawMark)
-        this.right.set('listen:false', () => drawListening(false))
+        this.right.set('listen:calibrate', () => drawListening(false))
         this.texts = { claim: 'Teach it your nod', meta: 'Nod three times now, slowly, like saying yes.', hint: '' }
         break
     }

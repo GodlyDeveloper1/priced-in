@@ -74,14 +74,14 @@ export function glassesCard(card: Card, position?: { index: number; total: numbe
 	].join('\n');
 }
 
-export function listeningScreen(paused: boolean, note = ''): string {
+export function listeningScreen(paused: boolean, note = '', secondsLeft: number | null = null): string {
 	return [
-		paused ? 'PAUSED' : 'LISTENING',
+		paused ? 'MIC OFF' : secondsLeft !== null ? `LISTENING · ${secondsLeft}s` : 'LISTENING',
 		'',
-		note ? shorten(note, LINE * 2) : 'Odds appear when someone',
-		note ? '' : 'predicts something.',
+		paused ? 'Nobody is being heard.' : note ? shorten(note, LINE * 2) : 'Odds appear when someone',
+		paused || note ? '' : 'predicts something.',
 		'',
-		paused ? 'tap: listen' : 'tap: pause · 2x tap: exit',
+		paused ? `tap: listen ${LISTEN_SECONDS}s` : 'tap: stop · 2x tap: exit',
 	].join('\n');
 }
 
@@ -123,10 +123,26 @@ export function cardScreen(card: Card, position?: { index: number; total: number
 	};
 }
 
-export function listeningScreenText(paused: boolean, heard: string, cards: number): ScreenText {
+/** How long one tap listens for, in tap-to-listen mode. */
+export const LISTEN_SECONDS = 30;
+
+/**
+ * The listening screen. `secondsLeft` is set in tap-to-listen mode (the
+ * default): the mic is on only for a short window after a tap, so the people
+ * around the wearer are not being listened to all the time.
+ */
+export function listeningScreenText(paused: boolean, heard: string, cards: number, secondsLeft: number | null = null): ScreenText {
+	const swipe = cards ? `swipe: ${cards} card${cards === 1 ? '' : 's'}` : '';
+	if (paused) {
+		return {
+			claim: 'Mic off. Nobody is being heard.',
+			meta: secondsLeft === null ? 'Tap to start listening again.' : `Tap to listen for ${LISTEN_SECONDS} seconds.`,
+			hint: [secondsLeft === null ? 'tap: listen' : `tap: listen ${LISTEN_SECONDS}s`, swipe, '2x tap: exit'].filter(Boolean).join(' · '),
+		};
+	}
 	return {
-		claim: heard ? wrap(`Heard: "${heard}"`, LINE, 2).join('\n') : paused ? 'Paused. Nothing is being heard.' : 'Say something about the future.',
-		meta: paused ? 'Tap to start listening again.' : 'Odds appear when someone predicts.',
-		hint: [paused ? 'tap: listen' : 'tap: pause', cards ? `swipe: ${cards} card${cards === 1 ? '' : 's'}` : '', '2x tap: exit'].filter(Boolean).join(' · '),
+		claim: heard ? wrap(`Heard: "${heard}"`, LINE, 2).join('\n') : 'Say something about the future.',
+		meta: secondsLeft === null ? 'Odds appear when someone predicts.' : `Listening ${secondsLeft}s more, then mic off.`,
+		hint: [secondsLeft === null ? 'tap: pause' : 'tap: stop', swipe, '2x tap: exit'].filter(Boolean).join(' · '),
 	};
 }

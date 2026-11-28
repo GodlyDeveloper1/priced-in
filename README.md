@@ -24,7 +24,7 @@ Main track: **02 · Crypto & DeFi** (Polymarket). Second track: **01 · Messagin
 
 A phone can show odds, but only after you stop the conversation, unlock it and search. Priced In works while you stay in the moment: in a meeting, listening to a podcast, arguing with a friend. Reading takes no effort at all and acting is one tap or one nod.
 
-When it is not sure, it stays quiet. A wrong card is worse than no card, so every match has to clear a confidence bar, and the [accuracy report](eval/ACCURACY.md) publishes the misses: quiet on 20 of 20 non-predictions, 12 of 30 predictions carded, no wrong cards.
+When it is not sure, it stays quiet. A wrong card is worse than no card, so every match has to clear a confidence bar, and the [accuracy report](eval/ACCURACY.md) publishes the misses: quiet on 20 of 20 non-predictions and 12 of 12 jokes, 10 of 30 predictions carded, no wrong cards.
 
 ## Telegram: your group's predictions, priced and kept
 
@@ -53,11 +53,13 @@ The bot only spends a model call on messages that talk about the future (a quick
 
 | On the glasses or R1 ring | On a card | On the listening screen |
 | --- | --- | --- |
-| Tap | Paper bet ($10) on the claim | Pause or resume listening |
+| Tap | Paper bet ($10) on the claim | Listen for 30 seconds (tap again to stop early) |
 | Hold | Share the card to Telegram | |
 | Swipe down / up | Older / newer card | Older cards |
 | Double tap | Exit | Exit |
 | Nod | Paper bet (after teaching it your nod once) | |
+
+**Tap to listen is the default.** The microphone is off until you tap, listens for 30 seconds with a countdown on the glasses, then turns itself off. People around you are not being listened to all day. "Keep listening all the time" is an opt-in switch on the phone screen; with it on, tap pauses and resumes instead.
 
 The phone screen shows the latest card, your paper bets with live profit and loss, what was heard, a box to type a sentence, and setup.
 
@@ -132,12 +134,12 @@ Use your computer's LAN address instead of localhost: set `VITE_SERVER_URL=http:
 cd server && npm run eval
 ```
 
-Runs 50 sentences through the same pipeline: 30 predictions and 20 sentences that must get no card (past facts, opinions, plans, questions). It writes `eval/report.md` with how often Priced In stayed quiet, how often it found a market, every market it picked, and the time from sentence to card. Mark the "Right?" column by hand and publish the misses with the result.
+Runs 62 sentences through the same pipeline: 30 predictions, 20 sentences that must get no card (past facts, opinions, plans, questions) and 12 jokes and sarcastic lines that must get no card either. It writes `eval/report.md` with how often Priced In stayed quiet, how often it found a market, every market it picked, and the time from sentence to card. Mark the "Right?" column by hand and publish the misses with the result.
 
 ## Tests
 
 ```bash
-cd server && npm test     # 31 tests: sentence cutting, Polymarket parsing, claim-to-card logic, card layout, paper P&L, nod detection, Telegram bot and receipts
+cd server && npm test     # 39 tests: sentence cutting, Polymarket parsing, claim-to-card logic, card layout, paper P&L, nod detection, Telegram bot and receipts
 cd app && npm run build   # typecheck and build the glasses app
 ```
 
@@ -145,7 +147,8 @@ cd app && npm run build   # typecheck and build the glasses app
 
 - **Nod is untested on real glasses.** The simulator streams the microphone but not motion data, and we had no G2 during the build. The detector is tested on synthetic motion; tap and the ring do everything nod does.
 - **Matching can be wrong.** Some predictions have no market, and close-but-different markets exist (a different price, a different year). The judge is told to refuse those, the confidence bar filters the rest, and the eval measures what gets through.
-- **It hears everyone nearby.** Audio is sent to your own server for transcription and never stored; only the text of what was heard is kept in memory for context. Pause with one tap.
+- **It hears everyone nearby while it listens.** That is why the mic is off by default and only listens for 30 seconds after a tap, with a countdown on screen. Audio is sent to your own server for transcription and never stored; only the text of what was heard is kept in memory for context.
+- **Sarcasm in the voice is lost in transcription.** Priced In drops claims the words mark as a joke ("yeah right", "and I'm the next pope", "imagine if"), and is told to stay quiet when unsure. A perfectly deadpan joke can still get through; the eval has a joke set to measure it.
 - **Telegram bots read groups only with privacy mode off**, and only groups they were added to. Members should know the bot is there; it says what it does on /start.
 - **Speech to text needs a network connection**, and a sentence takes a moment to price (see the speed figure in the eval report).
 

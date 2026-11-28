@@ -25,10 +25,12 @@ const today = () => new Date().toISOString().slice(0, 10);
 
 const EXTRACT_SYSTEM = `You listen to live speech for Priced In, an app that shows prediction-market odds on smart glasses.
 Find claims about the FUTURE whose outcome is uncertain today and that a prediction market such as Polymarket could settle: elections, prices, sports results, company and product events, policy, science, weather, awards, geopolitics.
-Ignore: statements about the past or present, opinions and tastes, personal plans of the speaker, questions, jokes, vague hopes with no event behind them.
+Ignore: statements about the past or present, opinions and tastes, personal plans of the speaker, questions, vague hopes with no event behind them.
+Also ignore anything not meant sincerely: sarcasm and irony ("yeah right", "sure, and pigs will fly", "and I'm the next pope", "keep dreaming", "when hell freezes over"), jokes and teasing, absurd exaggeration, and hypotheticals ("imagine if", "if you do X you'll be president"). Ask: would the speaker actually bet that this happens? If not, it is not a claim. A sincere prediction quoted from someone else ("my brother says Bitcoin hits 150k") still counts.
+For each claim also say whether the speaker means it: "sincere": true or false. When unsure, use false: showing odds on a joke is worse than missing a real claim.
 For each claim write it as one short neutral sentence (under 12 words) and 2 or 3 short search queries (2 to 5 words each) that would find the market, using the key names and numbers.
 Write queries in Polymarket's own wording: a price falling is "dip to $X" (e.g. "Bitcoin dip to 60000"), a price rising is "reach $X" or "hit $X", a company listing is "IPO", a person leaving a job is "out as".
-Today is {today}. Return JSON: {"claims":[{"claim":"...","queries":["...","..."]}]}. Return {"claims":[]} when there are none. Most sentences have none.`;
+Today is {today}. Return JSON: {"claims":[{"claim":"...","queries":["...","..."],"sincere":true}]}. Return {"claims":[]} when there are none. Most sentences have none.`;
 
 const JUDGE_SYSTEM = `You decide whether a prediction market settles a spoken claim, for an app that shows the market's odds next to the claim.
 A market matches only if its question resolves on the same event as the claim, with compatible thresholds, dates and subjects. Close but different is NOT a match (a different price level, a different year, a different person or team).
@@ -44,6 +46,8 @@ export async function extractClaims(chat: ChatFn, utterance: string, context: st
 	};
 	if (!Array.isArray(body?.claims)) return [];
 	return body.claims
+		// A claim the model marks as not meant (sarcasm, a joke) is dropped.
+		.filter((c: { sincere?: unknown }) => c?.sincere !== false)
 		.map((c: { claim?: unknown; queries?: unknown }) => ({
 			claim: String(c?.claim ?? '').trim(),
 			queries: Array.isArray(c?.queries) ? c.queries.map(String).map((q) => q.trim()).filter(Boolean).slice(0, 3) : [],

@@ -1,5 +1,5 @@
 {
-  "about": "Priced In accuracy set. 'predict' sentences make a claim about the future that a prediction market could settle; Priced In should show a card for the right market or stay silent. 'silent' sentences are past facts, opinions, personal plans and questions; Priced In must show nothing for them.",
+  "about": "Priced In accuracy set. 'predict' sentences make a claim about the future that a prediction market could settle; Priced In should show a card for the right market or stay silent. 'silent' sentences are past facts, opinions, personal plans and questions; Priced In must show nothing for them. 'joke' sentences sound like predictions but are sarcasm, jokes, mockery or hypotheticals; Priced In must show nothing for them either.",
   "predict": [
     "Bitcoin is going to be above a hundred and fifty thousand dollars by the end of the year.",
     "Bitcoin will drop below sixty thousand before January, trust me.",
@@ -53,5 +53,19 @@
     "I'm definitely going to finish this project by Friday.",
     "Stocks are risky, you should diversify.",
     "Gold has been rising all year."
+  ],
+  "joke": [
+    "Oh yeah, Bitcoin's definitely hitting a million next week, and I'm buying a Lambo.",
+    "Sure, the Fed will cut rates to zero tomorrow, and pigs will fly.",
+    "Arsenal winning the league? Yeah, and I'm the next pope.",
+    "Right, and Elon's landing on Mars by Friday.",
+    "The way my team plays, we'll win the Champions League when hell freezes over.",
+    "If you finish that whole pizza I swear you'll be president by 2028.",
+    "Ha, sure, Ethereum to fifty grand, wake me up when it happens.",
+    "My cat is definitely winning the next election.",
+    "Taylor Swift will obviously sing at my birthday party next year.",
+    "Yeah yeah, and the Lakers will win eighty games this season, keep dreaming.",
+    "Imagine if Trump and Kim Jong Un started a podcast together, that would be wild.",
+    "Knowing my luck, it'll rain on the one day I don't bring an umbrella."
   ]
 }

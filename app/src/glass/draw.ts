@@ -229,13 +229,57 @@ export async function drawMark(): Promise<Uint8Array> {
   return png(c)
 }
 
-export async function drawListening(paused: boolean): Promise<Uint8Array> {
+/**
+ * The right-hand picture on the listening screen. With `secondsLeft` set
+ * (tap-to-listen mode), a ring empties as the listening window runs out.
+ */
+export async function drawListening(paused: boolean, secondsLeft: number | null = null, total = 30): Promise<Uint8Array> {
   const [c, ctx] = canvas()
   const cx = IMG_W / 2
-  ctx.fillStyle = paused ? DIM : BRIGHT
   if (paused) {
-    ctx.fillRect(cx - 22, 34, 14, 56)
-    ctx.fillRect(cx + 8, 34, 14, 56)
+    // A microphone with a line through it.
+    ctx.strokeStyle = MID
+    ctx.fillStyle = MID
+    ctx.lineWidth = 6
+    ctx.lineCap = 'round'
+    ctx.beginPath()
+    ctx.roundRect(cx - 14, 22, 28, 50, 14)
+    ctx.fill()
+    ctx.beginPath()
+    ctx.arc(cx, 58, 26, 0, Math.PI)
+    ctx.moveTo(cx, 84)
+    ctx.lineTo(cx, 98)
+    ctx.stroke()
+    ctx.strokeStyle = BRIGHT
+    ctx.beginPath()
+    ctx.moveTo(cx - 34, 20)
+    ctx.lineTo(cx + 34, 100)
+    ctx.stroke()
+  } else if (secondsLeft !== null) {
+    const r = 46
+    const cy = 60
+    ctx.lineWidth = 8
+    ctx.strokeStyle = DIM
+    ctx.beginPath()
+    ctx.arc(cx, cy, r, 0, 2 * Math.PI)
+    ctx.stroke()
+    ctx.strokeStyle = BRIGHT
+    ctx.lineCap = 'round'
+    ctx.beginPath()
+    ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + 2 * Math.PI * Math.max(0, Math.min(1, secondsLeft / total)))
+    ctx.stroke()
+    // A small microphone inside the ring; the exact seconds are in the text below.
+    ctx.fillStyle = BRIGHT
+    ctx.beginPath()
+    ctx.roundRect(cx - 8, cy - 22, 16, 28, 8)
+    ctx.fill()
+    ctx.strokeStyle = BRIGHT
+    ctx.lineWidth = 4
+    ctx.beginPath()
+    ctx.arc(cx, cy - 2, 15, 0, Math.PI)
+    ctx.moveTo(cx, cy + 13)
+    ctx.lineTo(cx, cy + 21)
+    ctx.stroke()
   } else {
     // A still sound-level shape: bars rising and falling like a voice.
     const bars = [10, 22, 38, 54, 40, 28, 46, 30, 18, 10]
@@ -250,7 +294,7 @@ export async function drawListening(paused: boolean): Promise<Uint8Array> {
   ctx.textAlign = 'center'
   ctx.fillStyle = paused ? MID : BRIGHT
   ctx.font = `700 18px ${PLAIN}`
-  ctx.fillText(paused ? 'Paused' : 'Listening', cx, 122)
+  ctx.fillText(paused ? 'Mic off' : 'Listening', cx, 132)
   return png(c)
 }
 

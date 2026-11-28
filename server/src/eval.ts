@@ -5,6 +5,8 @@
 //
 // What it measures:
 //   - Silence: sentences with no prediction must produce no card. Scored automatically.
+//   - Jokes: sarcasm, teasing and hypotheticals that sound like predictions must
+//     also produce no card. `npm run eval -- --jokes` runs just these.
 //   - Coverage: predictions that got a card.
 //   - Correctness: for every card, the report lists the market it picked.
 //     Fill in the "Right?" column by hand; a market that settles a different
@@ -22,10 +24,10 @@ import { price, type Card } from './pricer.ts';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const evalDir = path.resolve(here, '../../eval');
-const set = JSON.parse(readFileSync(path.join(evalDir, 'sentences.json'), 'utf8')) as { predict: string[]; silent: string[] };
+const set = JSON.parse(readFileSync(path.join(evalDir, 'sentences.json'), 'utf8')) as { predict: string[]; silent: string[]; joke: string[] };
 
 interface Row {
-	kind: 'predict' | 'silent';
+	kind: 'predict' | 'silent' | 'joke';
 	sentence: string;
 	claims: string[];
 	nearMiss: string;
@@ -75,19 +77,28 @@ async function main() {
 	// `npm run eval -- --missed` reruns only the predictions that got no card last time,
 	// and prints what search returned for each, to see why.
 	if (process.argv.includes('--missed')) return missed();
+	if (process.argv.includes('--jokes')) return jokes();
+	// `--report` rebuilds report.md from the last run's results.json, without calling any model.
+	if (process.argv.includes('--report')) return writeReport(JSON.parse(readFileSync(path.join(evalDir, 'results.json'), 'utf8')) as Row[]);
 
 	const rows: Row[] = [];
-	const all = [...set.predict.map((s) => ['predict', s] as const), ...set.silent.map((s) => ['silent', s] as const)];
+	const all = [...set.predict.map((s) => ['predict', s] as const), ...set.silent.map((s) => ['silent', s] as const), ...set.joke.map((s) => ['joke', s] as const)];
 	for (const [i, [kind, sentence]] of all.entries()) {
 		process.stdout.write(`${i + 1}/${all.length} ${sentence.slice(0, 60)}… `);
 		const row = await run(kind, sentence);
 		rows.push(row);
 		console.log(row.error ? `error: ${row.error}` : row.cards.length ? `card: ${row.cards[0].question}` : 'silent');
 	}
+	writeReport(rows);
+}
 
+/** Writes eval/report.md and eval/results.json from a finished run. */
+function writeReport(rows: Row[]) {
 	const predict = rows.filter((r) => r.kind === 'predict');
 	const silent = rows.filter((r) => r.kind === 'silent');
 	const quiet = silent.filter((r) => !r.cards.length && !r.error).length;
+	const joke = rows.filter((r) => r.kind === 'joke');
+	const jokeQuiet = joke.filter((r) => !r.cards.length && !r.error).length;
 	const carded = predict.filter((r) => r.cards.length).length;
 	const errors = rows.filter((r) => r.error).length;
 	const cardTimes = rows.filter((r) => r.cards.length).map((r) => r.ms);
@@ -100,6 +111,7 @@ async function main() {
 		'## Summary',
 		'',
 		`- **Stays quiet when nothing is predicted:** ${quiet} of ${silent.length} sentences showed no card.`,
+		`- **Not fooled by jokes and sarcasm:** ${jokeQuiet} of ${joke.length} joking or sarcastic sentences showed no card.`,
 		`- **Finds a market for predictions:** ${carded} of ${predict.length} predictions got a card. Some predictions have no open market, so 100% is not the goal; a wrong card is worse than none.`,
 		`- **Picks the right market:** fill in the "Right?" column below. Count a card as right only if its market settles the same claim.`,
 		`- **Speed:** median ${(median(cardTimes) / 1000).toFixed(1)} s from sentence to card.`,
@@ -120,14 +132,49 @@ async function main() {
 		'',
 		'| Sentence | Result |',
 		'| --- | --- |',
-		...silent.map((r) => `| ${cell(r.sentence)} | ${r.error ? `error: ${cell(r.error)}` : r.cards.length ? `**wrong card:** ${cell(r.cards[0].question)}` : 'no card ✓'} |`),
+		...silent.map(quietRow),
+		'',
+		'## Jokes and sarcasm that should get no card',
+		'',
+		'| Sentence | Result |',
+		'| --- | --- |',
+		...joke.map(quietRow),
 		'',
 	];
 
 	mkdirSync(evalDir, { recursive: true });
 	writeFileSync(path.join(evalDir, 'report.md'), lines.join('\n') + '\n');
 	writeFileSync(path.join(evalDir, 'results.json'), JSON.stringify(rows, null, 2));
-	console.log(`\nQuiet on ${quiet}/${silent.length}, cards on ${carded}/${predict.length}. Report: eval/report.md`);
+	console.log(`\nQuiet on ${quiet}/${silent.length}, not fooled by ${jokeQuiet}/${joke.length} jokes, cards on ${carded}/${predict.length}. Report: eval/report.md`);
+}
+
+const quietRow = (r: Row) =>
+	`| ${cell(r.sentence)} | ${r.error ? `error: ${cell(r.error)}` : r.cards.length ? `**wrong card:** ${cell(r.cards[0].question)}` : 'no card ✓'} |`;
+
+/** Runs only the joke and sarcasm sentences, and writes eval/jokes.md. */
+async function jokes() {
+	const rows: Row[] = [];
+	for (const [i, sentence] of set.joke.entries()) {
+		process.stdout.write(`${i + 1}/${set.joke.length} ${sentence.slice(0, 60)}… `);
+		const row = await run('joke', sentence);
+		rows.push(row);
+		console.log(row.error ? `error: ${row.error}` : row.cards.length ? `WRONG CARD: ${row.cards[0].question}` : 'silent ✓');
+	}
+	const quiet = rows.filter((r) => !r.cards.length && !r.error).length;
+	const lines = [
+		'# Jokes and sarcasm',
+		'',
+		`Run on ${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC with \`${config.llm.model}\`. Sentences that sound like predictions but are not meant: Priced In must show no card.`,
+		'',
+		`**Not fooled:** ${quiet} of ${rows.length}.`,
+		'',
+		'| Sentence | Result |',
+		'| --- | --- |',
+		...rows.map(quietRow),
+		'',
+	];
+	writeFileSync(path.join(evalDir, 'jokes.md'), lines.join('\n') + '\n');
+	console.log(`\nNot fooled by ${quiet}/${rows.length} jokes. Report: eval/jokes.md`);
 }
 
 async function missed() {

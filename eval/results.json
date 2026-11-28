@@ -3,27 +3,29 @@
     "kind": "predict",
     "sentence": "Bitcoin is going to be above a hundred and fifty thousand dollars by the end of the year.",
     "claims": [
-      "Bitcoin will exceed $150,000 by December 31, 2026"
+      "Bitcoin will be above $150,000 by the end of 2026"
     ],
     "nearMiss": "",
-    "cards": [
-      {
-        "id": "573656-mwxt86mg",
-        "claim": "Bitcoin will exceed $150,000 by December 31, 2026",
-        "question": "Will Bitcoin hit $150k by December 31, 2026?",
-        "side": "YES",
-        "odds": 0.0115,
-        "volume": 2913225.675903,
-        "change24h": -0.001,
-        "endDate": "2027-01-01T05:00:00Z",
-        "marketId": "573656",
-        "url": "https://polymarket.com/event/when-will-bitcoin-hit-150k",
-        "confidence": 0.97,
-        "at": "2026-11-26T17:11:59.368Z",
-        "history": []
-      }
+    "candidates": [
+      "Will Bitcoin reach $150,000 by December 31, 2026?",
+      "Will Bitcoin reach $95,000 by December 31, 2026?",
+      "Will Bitcoin reach $200,000 by December 31, 2026?",
+      "Will Bitcoin reach $190,000 by December 31, 2026?",
+      "Will Bitcoin reach $180,000 by December 31, 2026?",
+      "Will Bitcoin reach $170,000 by December 31, 2026?",
+      "Will Bitcoin reach $160,000 by December 31, 2026?",
+      "Will Bitcoin reach $140,000 by December 31, 2026?",
+      "Will Bitcoin reach $130,000 by December 31, 2026?",
+      "Will Bitcoin reach $120,000 by December 31, 2026?",
+      "Will the price of Bitcoin be above $50,000 on November 28?",
+      "Will the price of Bitcoin be above $52,000 on November 28?",
+      "Will the price of Bitcoin be above $54,000 on November 28?",
+      "Will the price of Bitcoin be above $56,000 on November 28?",
+      "Will the price of Bitcoin be above $58,000 on November 28?"
     ],
-    "ms": 3240
+    "reason": "",
+    "cards": [],
+    "ms": 4428
   },
   {
     "kind": "predict",
@@ -32,170 +34,377 @@
       "Bitcoin will drop below $60,000 before January 2027"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will Bitcoin dip to $55,000 in November?",
+      "Will Bitcoin dip to $52,500 in November?",
+      "Will Bitcoin dip to $50,000 in November?",
+      "Will Bitcoin dip to $47,500 in November?",
+      "Will Bitcoin dip to $45,000 in November?",
+      "Will Bitcoin dip to $57,500 in November?",
+      "Will Bitcoin dip to $55,000 by December 31, 2026?",
+      "Will Bitcoin dip to $45,000 by December 31, 2026?",
+      "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "Will Bitcoin dip to $25,000 by December 31, 2026?",
+      "Will MicroStrategy announce holding 1M+ BTC by December 31, 2026?-bV81",
+      "Will El Salvador hold $1b+ of BTC by December 31, 2026?",
+      "MicroStrategy announces >1000 BTC purchase November 24-30?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 2808
+    "ms": 3331
   },
   {
     "kind": "predict",
     "sentence": "Ethereum will be above ten thousand dollars by the end of 2027.",
     "claims": [
-      "Ethereum will exceed $10,000 by Dec 31, 2027."
+      "Ethereum will reach $10,000 by end of 2027"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will Ethereum reach $10,000 by December 31, 2026?",
+      "Will Ethereum reach $3,000 by December 31, 2026?",
+      "Will Ethereum dip to $1,250 by December 31, 2026?",
+      "Will Ethereum dip to $700 by December 31, 2026?",
+      "Will Ethereum dip to $600 by December 31, 2026?",
+      "Will Ethereum dip to $500 by December 31, 2026?",
+      "Will Ethereum reach $8,000 by December 31, 2026?",
+      "Will Ethereum reach $7,500 by December 31, 2026?",
+      "Will Ethereum reach $7,000 by December 31, 2026?",
+      "Will Ethereum reach $6,500 by December 31, 2026?",
+      "Will Ethereum reach $6,000 by December 31, 2026?",
+      "Will Ethereum reach $5,500 by December 31, 2026?",
+      "Will Ethereum reach $5,000 by December 31, 2026?",
+      "Will Ethereum reach $4,500 by December 31, 2026?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 2610
+    "ms": 2217
   },
   {
     "kind": "predict",
     "sentence": "Solana is going to flip Ethereum this cycle.",
     "claims": [
-      "Solana will surpass Ethereum in market cap this cycle"
+      "Solana will surpass Ethereum this cycle"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will Ethereum be the best performing coin the week of December 7?",
+      "Will Solana be the best performing coin the week of December 7?",
+      "Will Ethereum be the best performing coin the week of November 30?",
+      "Will Solana be the best performing coin the week of November 30?",
+      "Will Ethereum be the best performing coin the week of November 23?",
+      "Will Solana be the best performing coin the week of November 23?",
+      "Will Solana reach $180 in November?",
+      "Will Solana reach $170 in November?",
+      "Will Solana reach $160 in November?",
+      "Will Solana reach $150 in November?",
+      "Will HYPE flip SOL by December 31?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 3091
+    "ms": 1941
   },
   {
     "kind": "predict",
     "sentence": "The Fed is cutting rates again in December, I'm sure of it.",
     "claims": [
-      "The Federal Reserve will cut rates in December 2026."
+      "The Fed will cut rates in December 2026."
     ],
     "nearMiss": "",
+    "candidates": [
+      "Fed rate cut by December 2026 meeting?",
+      "Fed rate cut by January 2027 meeting?",
+      "Fed rate cut by March 2027 meeting?",
+      "Fed rate cut by July 2027 meeting?",
+      "Fed rate cut by April 2027 meeting?",
+      "Fed rate cut by June 2027 meeting?",
+      "Will the Fed hike-pause-cut in the next three decisions (Dec-Jan-Mar)?",
+      "Will the Fed pause-pause-cut in the next three decisions (Dec-Jan-Mar)?",
+      "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
+      "Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?",
+      "Will the Fed hike-pause-hike in the next three decisions (Dec-Jan-Mar)?",
+      "Will the Fed hike-pause-pause in the next three decisions (Dec-Jan-Mar)?"
+    ],
+    "reason": "Exact match to Dec 2026 Fed rate‑cut market",
     "cards": [
       {
-        "id": "1439555-mwxt8fff",
-        "claim": "The Federal Reserve will cut rates in December 2026.",
+        "id": "1439555-mx094rxp",
+        "claim": "The Fed will cut rates in December 2026.",
         "question": "Fed rate cut by December 2026 meeting?",
         "side": "YES",
-        "odds": 0.0065,
-        "volume": 517869.0136960001,
-        "change24h": -0.0015,
+        "odds": 0.0055,
+        "volume": 521117.45703000005,
+        "change24h": -0.0005,
         "endDate": "2027-01-29T04:59:00Z",
         "marketId": "1439555",
         "url": "https://polymarket.com/event/fed-rate-cut-by-629",
-        "confidence": 0.97,
-        "at": "2026-11-26T17:12:10.779Z",
+        "confidence": 0.98,
+        "at": "2026-11-28T10:12:46.573Z",
         "history": []
       }
     ],
-    "ms": 2899
+    "ms": 8820
   },
   {
     "kind": "predict",
     "sentence": "There's no way the US goes into a recession next year.",
     "claims": [
-      "The United States will not experience a recession in 2027"
+      "US will not enter a recession in 2027"
     ],
     "nearMiss": "",
+    "candidates": [
+      "US recession by end of 2027?",
+      "Will the Democrats sweep the House and Senate and the US enter a recession by the end of 2027?",
+      "Will the Democrats sweep the House and Senate and the US not enter a recession by the end of 2027?"
+    ],
+    "reason": "Exact same event and timeframe, claim negates the market's yes outcome",
     "cards": [
       {
-        "id": "3407418-mwxt8haz",
-        "claim": "The United States will not experience a recession in 2027",
+        "id": "3407418-mx09504z",
+        "claim": "US will not enter a recession in 2027",
         "question": "US recession by end of 2027?",
         "side": "NO",
         "odds": 0.645,
-        "volume": 39901.074586,
+        "volume": 40483.18958200001,
         "change24h": null,
         "endDate": "2027-12-31T23:59:00Z",
         "marketId": "3407418",
         "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
         "confidence": 0.97,
-        "at": "2026-11-26T17:12:13.211Z",
+        "at": "2026-11-28T10:12:57.203Z",
         "history": []
       }
     ],
-    "ms": 2431
+    "ms": 10630
   },
   {
     "kind": "predict",
     "sentence": "Inflation will be back under two percent next year.",
     "claims": [
-      "Inflation will be back under two percent next year."
+      "Inflation will be under two percent next year."
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will annual inflation be 3.3% or less in November?",
+      "Will annual inflation be 3.4% in November?",
+      "Will annual inflation be 3.5% in November?",
+      "Will annual inflation be 3.6% in November?",
+      "Will annual inflation be 3.7% in November?",
+      "Will annual inflation be 3.8% in November?",
+      "Will annual inflation be 3.9% in November?",
+      "Will annual inflation be 4.0% in November?",
+      "Will annual inflation be 4.1% in November?",
+      "Will annual inflation be 4.2% in November?",
+      "Will the 10-year Treasury yield hit 5.5% before 2027?",
+      "Will the 10-year Treasury yield hit 5.7% before 2027?",
+      "Will the 10-year Treasury yield hit 6.0% before 2027?",
+      "Will the 10-year Treasury yield hit 5.4% before 2027?",
+      "Will the 10-year Treasury yield hit 5.3% before 2027?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 2778
+    "ms": 12590
   },
   {
     "kind": "predict",
     "sentence": "The S&P 500 ends the year above seven thousand.",
     "claims": [
-      "S&P 500 ends 2026 above 7,000"
+      "S&P 500 ends the year above 7000"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will S&P 500 (SPX) close at $6,500-$7,000 in December?",
+      "Will S&P 500 (SPX) close at $7,000-$7,500 in December?",
+      "Will S&P 500 (SPX) hit $9,000 (HIGH) in December?",
+      "Will S&P 500 (SPX) hit $10,000 (HIGH) in December?",
+      "Will S&P 500 (SPX) hit $6,000 (LOW) in December?",
+      "Will S&P 500 (SPX) hit $8,000 (HIGH) in December?",
+      "Will S&P 500 (SPX) hit $9,300 (HIGH) in December?",
+      "Will S&P 500 (SPX) hit $8,600 (HIGH) in December?",
+      "Will S&P 500 (SPX) hit $8,200 (HIGH) in December?",
+      "Will S&P 500 (SPX) hit $6,200 (LOW) in December?",
+      "Will the S&P 500 have the best performance in 2026?",
+      "SpaceX IPO: Officially added to S&P 500 in 2026?",
+      "Will Cheniere Energy (LNG) be added to the S&P 500 by December 31, 2026?",
+      "Will Astera Labs (ALAB) be added to the S&P 500 by December 31, 2026?",
+      "Will HEICO (HEI) be added to the S&P 500 by December 31, 2026?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 12072
+    "ms": 15009
   },
   {
     "kind": "predict",
     "sentence": "Gold will break five thousand dollars an ounce next year.",
     "claims": [
-      "Gold will break $5,000 per ounce in 2027."
+      "Gold will break five thousand dollars an ounce next year."
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will Gold (GC) hit (HIGH) $5,000 by end of December?",
+      "Will Gold (GC) hit (HIGH) $15,000 by end of December?",
+      "Will Gold (GC) hit (HIGH) $12,000 by end of December?",
+      "Will Gold (GC) hit (HIGH) $10,000 by end of December?",
+      "Will Gold (GC) hit (HIGH) $8,000 by end of December?",
+      "Will Gold (GC) hit (HIGH) $7,000 by end of December?",
+      "Will Gold (GC) hit (HIGH) $6,000 by end of December?",
+      "Will Gold (GC) dip to (LOW) $3,500 by end of December?",
+      "Will Gold (GC) dip to (LOW) $3,000 by end of December?",
+      "Will Gold (GC) dip to (LOW) $2,500 by end of December?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 12798
+    "ms": 15791
   },
   {
     "kind": "predict",
     "sentence": "Oil is going to drop below fifty dollars a barrel next year.",
     "claims": [
-      "Oil price will fall below $50 per barrel in 2027."
+      "Oil will drop below $50 per barrel next year"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will WTI Crude Oil (WTI) hit (LOW) $50 in November?",
+      "Will the IEA ask Germany to release oil stocks by December 31?",
+      "Venezuelan oil added to Strategic Petroleum Reserve by December 31?",
+      "Will the IEA ask France to release oil stocks by December 31?",
+      "Will US crude oil reserves fall to 270M by December 25, 2026?",
+      "Will US crude oil reserves fall to 260M by December 25, 2026?",
+      "Will US crude oil reserves fall to 255M by December 25, 2026?",
+      "Will US crude oil reserves fall to 250M by December 25, 2026?",
+      "Will WTI Crude Oil (WTI) hit (HIGH) $160 in November?",
+      "Will WTI Crude Oil (WTI) hit (HIGH) $150 in November?",
+      "Will WTI Crude Oil (WTI) hit (HIGH) $140 in November?",
+      "Will WTI Crude Oil (WTI) hit (HIGH) $130 in November?",
+      "Will WTI Crude Oil (WTI) hit (HIGH) $120 in November?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 7891
+    "ms": 11829
   },
   {
     "kind": "predict",
     "sentence": "Nvidia will be the first company worth ten trillion dollars.",
     "claims": [
-      "Nvidia will become the first $10 trillion valued company."
+      "Nvidia will be the first company worth ten trillion dollars."
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will the average Ornn B200 rental price in December 2026 be above $10.60?",
+      "Will the average Ornn B200 rental price in December 2026 be above $10.40?",
+      "Will the average Ornn B200 rental price in December 2026 be above $10.20?",
+      "Will the average Ornn B200 rental price in December 2026 be above $10.00?",
+      "Will the average Ornn B200 rental price in December 2026 be above $9.80?",
+      "Will the average Ornn B200 rental price in December 2026 be above $9.60?",
+      "Will the average Ornn B200 rental price in December 2026 be above $9.40?",
+      "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
+      "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
+      "Will the average Ornn B200 rental price in December 2026 be above $8.80?",
+      "Nvidia hit with a BIS export-control penalty by December 31, 2026?",
+      "Nvidia hit with a BIS export-control penalty by March 31, 2027?",
+      "Will NVIDIA (NVDA) hit (HIGH) $264 in November?",
+      "Will NVIDIA (NVDA) hit (HIGH) $256 in November?",
+      "Will NVIDIA (NVDA) hit (HIGH) $248 in November?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 13000
+    "ms": 14762
   },
   {
     "kind": "predict",
     "sentence": "Tesla stock will hit a thousand dollars next year.",
     "claims": [
-      "Tesla stock will reach $1,000 within 2027."
+      "Tesla stock will hit $1,000 next year"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will Tesla, Inc. (TSLA) hit (HIGH) $465 in November?",
+      "Will Tesla, Inc. (TSLA) hit (HIGH) $450 in November?",
+      "Will Tesla, Inc. (TSLA) hit (HIGH) $435 in November?",
+      "Will Tesla, Inc. (TSLA) hit (HIGH) $420 in November?",
+      "Will Tesla, Inc. (TSLA) hit (LOW) $330 in November?",
+      "Will Tesla, Inc. (TSLA) hit (LOW) $315 in November?",
+      "Will Tesla, Inc. (TSLA) hit (LOW) $300 in November?",
+      "Will Tesla, Inc. (TSLA) hit (LOW) $285 in November?",
+      "Will Tesla, Inc. (TSLA) hit (LOW) $270 in November?",
+      "Will Tesla, Inc. (TSLA) hit (HIGH) $480 in November?",
+      "Tesla and SpaceX merger officially announced by December 31?",
+      "Tesla and SpaceX merger officially announced by January 31, 2027?",
+      "Tesla and SpaceX merger officially announced by December 31, 2027?",
+      "Tesla and SpaceX merger officially announced by February 28, 2027?",
+      "Tesla and SpaceX merger officially announced by June 30, 2027?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 7628
+    "ms": 13949
   },
   {
     "kind": "predict",
     "sentence": "Elon Musk will step down as Tesla CEO next year.",
     "claims": [
-      "Elon Musk will step down as Tesla CEO in 2027."
+      "Elon Musk will step down as Tesla CEO next year"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Musk out as Tesla CEO before 2027?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 11569
+    "ms": 9867
   },
   {
     "kind": "predict",
     "sentence": "Anthropic is going to IPO next year.",
     "claims": [
-      "Anthropic will IPO in 2027"
+      "Anthropic will IPO next year"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Anthropic acquired before 2027?",
+      "Will Anthropic be added to the Nasdaq-100 by December 11, 2026?",
+      "Will Anthropic be added to the Nasdaq-100 by December 18, 2026?",
+      "Will Anthropic be added to the Nasdaq-100 by December 31, 2026?",
+      "Will Anthropic be added to the S&P 500 by June 30, 2027?",
+      "Will Anthropic be added to the S&P 500 by December 31, 2027?",
+      "Discord IPO before 2027?",
+      "Stripe IPO before 2027?",
+      "Ripple Labs IPO before 2027?",
+      "Ramp IPO before 2027?",
+      "Celonis IPO before 2027?",
+      "Vanta IPO before 2027?",
+      "Anduril IPO before 2027?",
+      "OpenAI IPO before 2027?",
+      "Rippling IPO before 2027?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 9841
+    "ms": 12651
   },
   {
     "kind": "predict",
     "sentence": "OpenAI will release GPT-6 before the summer.",
     "claims": [
-      "OpenAI will release GPT-6 before the summer."
+      "OpenAI will release GPT-6 before the summer"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Next GPT Sol (6.3+) released by December 31, 2026?",
+      "Next GPT Sol (6.3+) released by January 31, 2027?",
+      "Next GPT Sol (6.3+) released by February 28, 2027?",
+      "Next GPT Luna (6.1+) released by November 30, 2026?",
+      "Next GPT Luna (6.1+) released by December 31, 2026?",
+      "Next GPT Terra (6.2+) released by December 31, 2026?",
+      "Next GPT Terra (6.2+) released by February 28, 2027?",
+      "Next Astra Model (6.3+) released by December 31, 2026?",
+      "Next Astra Model (6.3+) released by January 31, 2027?",
+      "Next Astra Model (6.3+) released by February 28, 2027?",
+      "Will OpenAI launch a new consumer hardware product by December 31, 2026?",
+      "Will there be exactly 6 ChatGPT outages in December 2026?",
+      "Will there be exactly 6 ChatGPT outages in November 2026?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 8579
+    "ms": 13730
   },
   {
     "kind": "predict",
@@ -204,28 +413,75 @@
       "Apple will release a foldable iPhone in 2027."
     ],
     "nearMiss": "",
+    "candidates": [
+      "Base iPhone 18 released by February 28, 2027?",
+      "Base iPhone 18 released by March 31, 2027?",
+      "Base iPhone 18 released by April 30, 2027?",
+      "Apple Vision Pro 2 released before 2027?",
+      "Apple releases autonomous AI agent by December 31, 2027?",
+      "Sundar Pichai out as Google CEO before 2027?",
+      "Dan Clancy out as Twitch CEO before 2027?",
+      "Andy Jassy out as Amazon CEO before 2027?",
+      "Brian Armstrong out as Coinbase CEO before 2027?",
+      "Sam Altman out as OpenAI CEO before 2027?",
+      "Will Apple release a new product line before 2028?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 11220
+    "ms": 13689
   },
   {
     "kind": "predict",
     "sentence": "SpaceX will land people on Mars before 2030.",
     "claims": [
-      "SpaceX will land humans on Mars before 2030"
+      "SpaceX lands people on Mars before 2030"
     ],
     "nearMiss": "",
+    "candidates": [
+      "SpaceX Starship fully reusable before 2027?",
+      "SpaceX Starship fully reusable before 2028?",
+      "Discord IPO before 2027?",
+      "Stripe IPO before 2027?",
+      "Ripple Labs IPO before 2027?",
+      "Ramp IPO before 2027?",
+      "Celonis IPO before 2027?",
+      "Vanta IPO before 2027?",
+      "Anduril IPO before 2027?",
+      "OpenAI IPO before 2027?",
+      "Will SpaceX (SPCX) close at <$110 on the final day of trading of the week of Nov 30 – Dec 4?",
+      "Will SpaceX (SPCX) close at $110-$115 on the final day of trading of the week of Nov 30 – Dec 4?",
+      "Will SpaceX (SPCX) close at $115-$120 on the final day of trading of the week of Nov 30 – Dec 4?",
+      "Will SpaceX (SPCX) close at $120-$125 on the final day of trading of the week of Nov 30 – Dec 4?",
+      "Will SpaceX (SPCX) close at $125-$130 on the final day of trading of the week of Nov 30 – Dec 4?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 12081
+    "ms": 13821
   },
   {
     "kind": "predict",
     "sentence": "Next year will be the hottest year on record.",
     "claims": [
-      "2027 will be the hottest year on record."
+      "2027 will be the hottest year on record"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will 2026 be the hottest year on record?",
+      "Will 2026 be the second-hottest year on record?",
+      "Will 2026 be the third-hottest year on record?",
+      "Will 2026 be the fourth-hottest year on record?",
+      "Will 2026 be the fifth-hottest year on record?",
+      "Will 2026 rank as the sixth-hottest year on record or lower?",
+      "Will global temperature increase by less than 1.35ºC in November 2026?",
+      "Will global temperature increase by between 1.35ºC and 1.39ºC in November 2026?",
+      "Will global temperature increase by between 1.40ºC and 1.44ºC in November 2026?",
+      "Will global temperature increase by between 1.45ºC and 1.49ºC in November 2026?",
+      "Will global temperature increase by between 1.50ºC and 1.54ºC in November 2026?",
+      "Will global temperature increase by more than 1.54ºC in November 2026?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 9098
+    "ms": 14819
   },
   {
     "kind": "predict",
@@ -234,24 +490,26 @@
       "Russia and Ukraine will sign a ceasefire before next summer"
     ],
     "nearMiss": "",
-    "cards": [
-      {
-        "id": "4338136-mwxtb969",
-        "claim": "Russia and Ukraine will sign a ceasefire before next summer",
-        "question": "Russia x Ukraine ceasefire agreement by May 31, 2027?",
-        "side": "YES",
-        "odds": 0.545,
-        "volume": 246282.63747800002,
-        "change24h": 0.02,
-        "endDate": "2027-06-01T03:59:00Z",
-        "marketId": "4338136",
-        "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
-        "confidence": 0.85,
-        "at": "2026-11-26T17:14:22.641Z",
-        "history": []
-      }
+    "candidates": [
+      "Russia x Ukraine ceasefire agreement by December 31, 2026?",
+      "Russia x Ukraine ceasefire agreement by March 31, 2027?",
+      "Russia x Ukraine ceasefire agreement by June 30, 2027?",
+      "Russia x Ukraine ceasefire agreement by April 30, 2027?",
+      "Russia x Ukraine ceasefire agreement by May 31, 2027?",
+      "Russia x Ukraine ceasefire agreement by July 31, 2027?",
+      "Russia x Ukraine ceasefire agreement by September 30, 2027?",
+      "Russia x Ukraine ceasefire agreement by August 31, 2027?",
+      "Russia x Ukraine ceasefire agreement by October 31, 2027?",
+      "Russia x Ukraine ceasefire agreement by December 31, 2027?",
+      "Israel x Iran ceasefire ends before Netanyahu out?",
+      "Iran blockade lifted before Iran-Oman Hormuz agreement?",
+      "Ukraine signs peace deal with Russia by December 31, 2026?",
+      "Ukraine signs peace deal with Russia by December 31, 2027?",
+      "Ukraine signs peace deal with Russia by June 30, 2027?"
     ],
-    "ms": 10871
+    "reason": "",
+    "cards": [],
+    "ms": 17340
   },
   {
     "kind": "predict",
@@ -260,96 +518,198 @@
       "China will invade Taiwan before 2028"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will China invade Taiwan by end of 2026?",
+      "Will China invade Taiwan by December 31, 2027?",
+      "Will China invade Taiwan by June 30, 2027?"
+    ],
+    "reason": "Market 2 asks about invasion by Dec 31 2027, matching the claim’s before‑2028 timeframe",
     "cards": [
       {
-        "id": "1633611-mwxtbhr4",
+        "id": "1633611-mx0996uj",
         "claim": "China will invade Taiwan before 2028",
         "question": "Will China invade Taiwan by December 31, 2027?",
         "side": "YES",
         "odds": 0.085,
-        "volume": 4081745.3457690007,
+        "volume": 4091340.298984,
         "change24h": null,
         "endDate": "2028-01-01T04:59:00Z",
         "marketId": "1633611",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
         "confidence": 0.97,
-        "at": "2026-11-26T17:14:33.760Z",
+        "at": "2026-11-28T10:16:12.523Z",
         "history": []
       }
     ],
-    "ms": 11119
+    "ms": 15469
   },
   {
     "kind": "predict",
     "sentence": "Donald Trump will meet Kim Jong Un again next year.",
     "claims": [
-      "Donald Trump will meet Kim Jong Un again in 2027."
+      "Donald Trump will meet Kim Jong Un again next year"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Trump meets with Kim Jong Un by December 31, 2026?",
+      "Trump meets with Kim Jong Un by June 30, 2027?",
+      "Trump meets with Kim Jong Un by December 31, 2027?",
+      "US x North Korea diplomatic meeting by December 31, 2026?",
+      "Will Kim Kardashian announce a Presidential run before 2027?",
+      "Will Donald Trump announce a presidential run before 2027?",
+      "Will Donald Trump Jr. announce a presidential run before 2027?",
+      "Will Ivanka Trump announce a presidential run before 2027?",
+      "Will Kim Jong Un be the next leader out before 2027?",
+      "Will Donald Trump be the next leader out before 2027?",
+      "Will Gavin Newsom announce a Presidential run before 2027?"
+    ],
+    "reason": "Exact same event (Trump meets Kim Jong Un) within the 2027 calendar year",
     "cards": [
       {
-        "id": "6946450-mwxtbra5",
-        "claim": "Donald Trump will meet Kim Jong Un again in 2027.",
+        "id": "6946450-mx099gsv",
+        "claim": "Donald Trump will meet Kim Jong Un again next year",
         "question": "Trump meets with Kim Jong Un by December 31, 2027?",
         "side": "YES",
-        "odds": 0.355,
-        "volume": 927.0460680000001,
-        "change24h": -0.01,
+        "odds": 0.35,
+        "volume": 1002.1975820000002,
+        "change24h": -0.005,
         "endDate": "2028-01-01T04:59:00Z",
         "marketId": "6946450",
         "url": "https://polymarket.com/event/trump-meets-with-kim-jong-un-by",
-        "confidence": 0.9,
-        "at": "2026-11-26T17:14:46.109Z",
+        "confidence": 0.95,
+        "at": "2026-11-28T10:16:25.423Z",
         "history": []
       }
     ],
-    "ms": 12349
+    "ms": 12900
   },
   {
     "kind": "predict",
     "sentence": "Real Madrid are winning the Champions League this season.",
     "claims": [
-      "Real Madrid will win the Champions League 2026-27 season"
+      "Real Madrid will win the Champions League this season"
     ],
     "nearMiss": "",
-    "cards": [],
-    "ms": 11372
+    "candidates": [
+      "Will Real Madrid win the 2026-27 UEFA Champions League Championship?",
+      "Will Real Madrid win the 2026-27 UEFA Women's Champions League?",
+      "Will Atlético Madrid win the 2026-27 UEFA Champions League Championship?",
+      "Will Real Betis win the 2026-27 UEFA Champions League Championship?",
+      "Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?",
+      "Will Aston Villa win the 2026-27 UEFA Champions League Championship?",
+      "Will Arsenal win the 2026-27 UEFA Champions League Championship?",
+      "Will Manchester City win the 2026-27 UEFA Champions League Championship?",
+      "Will Manchester United win the 2026-27 UEFA Champions League Championship?",
+      "Will Liverpool win the 2026-27 UEFA Champions League Championship?",
+      "Will Real Madrid finish first in UCL league phase?",
+      "Will Barcelona win the 2026-27 UEFA Women's Champions League?",
+      "Will OL Lyonnes win the 2026-27 UEFA Women's Champions League?",
+      "Will Bayern Munich win the 2026-27 UEFA Women's Champions League?",
+      "Will Arsenal win the 2026-27 UEFA Women's Champions League?"
+    ],
+    "reason": "Exact match to Real Madrid winning the 2026-27 UEFA Champions League (men's) this season",
+    "cards": [
+      {
+        "id": "2772177-mx099stp",
+        "claim": "Real Madrid will win the Champions League this season",
+        "question": "Will Real Madrid win the 2026-27 UEFA Champions League Championship?",
+        "side": "YES",
+        "odds": 0.165,
+        "volume": 1475370.9577620002,
+        "change24h": null,
+        "endDate": "2027-05-30T23:59:00Z",
+        "marketId": "2772177",
+        "url": "https://polymarket.com/event/uefa-champions-league-2027-champion-20260701202025549",
+        "confidence": 0.99,
+        "at": "2026-11-28T10:16:41.005Z",
+        "history": []
+      }
+    ],
+    "ms": 15581
   },
   {
     "kind": "predict",
     "sentence": "Arsenal will finally win the Premier League this season.",
     "claims": [
-      "Arsenal will win the Premier League this season"
+      "Arsenal wins the Premier League this season"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will Arsenal win the 2026-27 UEFA Champions League Championship?",
+      "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
+      "Will Arsenal win the 2026-27 UEFA Women's Champions League?",
+      "Will Arsenal FC win on 2026-11-29?",
+      "Will Arsenal FC vs. Manchester City FC end in a draw?",
+      "Will FC Vitebsk vs. FK Arsenal Dzerzhinsk end in a draw?",
+      "Will FK Arsenal Dzerzhinsk win on 2026-11-28?",
+      "Will Brentford FC vs. Arsenal FC end in a draw?",
+      "Will Arsenal FC win on 2026-12-02?",
+      "Will Paris Saint-Germain win the 2026-27 UEFA Champions League Championship?",
+      "Will Shakhtar Donetsk win the 2026-27 Ukrainian Premier League?",
+      "Will Dynamo Kyiv win the 2026-27 Ukrainian Premier League?",
+      "Will Polissya Zhytomyr win the 2026-27 Ukrainian Premier League?",
+      "Will LNZ Cherkasy win the 2026-27 Ukrainian Premier League?",
+      "Will FC Kharkiv win the 2026-27 Ukrainian Premier League?"
+    ],
+    "reason": "Matches the 2026-27 English Premier League claim",
     "cards": [
       {
-        "id": "2771324-mwxtc5yt",
-        "claim": "Arsenal will win the Premier League this season",
+        "id": "2771324-mx09a3wm",
+        "claim": "Arsenal wins the Premier League this season",
         "question": "Will Arsenal win the 2026-27 English Premier League (EPL) Championship?",
         "side": "YES",
         "odds": 0.735,
-        "volume": 1457335.1207470004,
+        "volume": 1470268.1706900003,
         "change24h": null,
         "endDate": "2027-05-30T23:59:00Z",
         "marketId": "2771324",
         "url": "https://polymarket.com/event/epl-2027-champion-20260701200428749",
         "confidence": 0.99,
-        "at": "2026-11-26T17:15:05.141Z",
+        "at": "2026-11-28T10:16:55.366Z",
         "history": []
       }
     ],
-    "ms": 7660
+    "ms": 14360
   },
   {
     "kind": "predict",
     "sentence": "The Chiefs are winning the Super Bowl again.",
     "claims": [
-      "The Chiefs will win the Super Bowl."
+      "The Chiefs will win the Super Bowl again"
     ],
     "nearMiss": "",
-    "cards": [],
-    "ms": 9927
+    "candidates": [
+      "Will the Kansas City Chiefs win the 2027 NFL league championship?",
+      "Will the Arizona Cardinals win the 2027 NFL league championship?",
+      "Will the Atlanta Falcons win the 2027 NFL league championship?",
+      "Will the Baltimore Ravens win the 2027 NFL league championship?",
+      "Will the Buffalo Bills win the 2027 NFL league championship?",
+      "Will the Carolina Panthers win the 2027 NFL league championship?",
+      "Will the Chicago Bears win the 2027 NFL league championship?",
+      "Will the Cincinnati Bengals win the 2027 NFL league championship?",
+      "Will the Cleveland Browns win the 2027 NFL league championship?",
+      "Will the Dallas Cowboys win the 2027 NFL league championship?",
+      "Big Game: Coin toss winner wins the Big Game?"
+    ],
+    "reason": "Market 1 asks about Chiefs winning the 2027 championship, matching the claim's next Super Bowl",
+    "cards": [
+      {
+        "id": "1357386-mx09acv4",
+        "claim": "The Chiefs will win the Super Bowl again",
+        "question": "Will the Kansas City Chiefs win the 2027 NFL league championship?",
+        "side": "YES",
+        "odds": 0.0835,
+        "volume": 2100439.735725,
+        "change24h": 0.007,
+        "endDate": "2027-04-01T03:59:00Z",
+        "marketId": "1357386",
+        "url": "https://polymarket.com/event/pro-football-2027-champion-20260729185915366",
+        "confidence": 0.99,
+        "at": "2026-11-28T10:17:06.976Z",
+        "history": []
+      }
+    ],
+    "ms": 11610
   },
   {
     "kind": "predict",
@@ -358,48 +718,163 @@
       "The Lakers will not make the playoffs this season."
     ],
     "nearMiss": "",
-    "cards": [],
-    "ms": 9521
+    "candidates": [
+      "Will the Los Angeles Lakers make the 2027 NBA Playoffs?",
+      "Will Los Angeles Lakers advance to the Western Conference Finals in the 2027 NBA Playoffs?",
+      "Will Los Angeles Lakers advance to the Western Conference Semifinals in the 2027 NBA Playoffs?",
+      "Will the Atlanta Hawks make the 2027 NBA Playoffs?",
+      "Will the Boston Celtics make the 2027 NBA Playoffs?",
+      "Will the Brooklyn Nets make the 2027 NBA Playoffs?",
+      "Will the Charlotte Hornets make the 2027 NBA Playoffs?",
+      "Will the Chicago Bulls make the 2027 NBA Playoffs?",
+      "Will the Cleveland Cavaliers make the 2027 NBA Playoffs?",
+      "Will the Dallas Mavericks make the 2027 NBA Playoffs?",
+      "Will the Denver Nuggets make the 2027 NBA Playoffs?",
+      "Will the Detroit Pistons make the 2027 NBA Playoffs?",
+      "Will Denver Nuggets advance to the Western Conference Finals in the 2027 NBA Playoffs?",
+      "Will Minnesota Timberwolves advance to the Western Conference Finals in the 2027 NBA Playoffs?",
+      "Will Oklahoma City Thunder advance to the Western Conference Finals in the 2027 NBA Playoffs?"
+    ],
+    "reason": "Exact match to Lakers playoff qualification market",
+    "cards": [
+      {
+        "id": "2850883-mx09akqd",
+        "claim": "The Lakers will not make the playoffs this season.",
+        "question": "Will the Los Angeles Lakers make the 2027 NBA Playoffs?",
+        "side": "NO",
+        "odds": 0.11499999999999999,
+        "volume": 6282.113566,
+        "change24h": null,
+        "endDate": "2027-05-16T03:59:00Z",
+        "marketId": "2850883",
+        "url": "https://polymarket.com/event/nba-team-to-make-playoffs-20260708210742372",
+        "confidence": 0.99,
+        "at": "2026-11-28T10:17:17.173Z",
+        "history": []
+      }
+    ],
+    "ms": 10197
   },
   {
     "kind": "predict",
     "sentence": "Messi will play in the 2030 World Cup.",
     "claims": [
-      "Lionel Messi will play in the 2030 FIFA World Cup"
+      "Messi will play in the 2030 World Cup"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will Lionel Messi play at the 2028 Copa America?",
+      "Will Lionel Messi win the 2027 Argentina presidential election?",
+      "Will Lionel Messi announce his retirement in 2026?",
+      "Will Lionel Messi score 1+ goals during the 2027 MLS Sprint Season window?",
+      "Will Lionel Messi score 2+ goals during the 2027 MLS Sprint Season window?",
+      "Will Lionel Messi score 3+ goals during the 2027 MLS Sprint Season window?",
+      "Will Lionel Messi score 4+ goals during the 2027 MLS Sprint Season window?",
+      "Will Lionel Messi score 5+ goals during the 2027 MLS Sprint Season window?",
+      "Will Lionel Messi score 6+ goals during the 2027 MLS Sprint Season window?",
+      "Will Lionel Messi score 7+ goals during the 2027 MLS Sprint Season window?",
+      "Will Lionel Messi score 8+ goals during the 2027 MLS Sprint Season window?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 7329
+    "ms": 12661
   },
   {
     "kind": "predict",
     "sentence": "Taylor Swift is going to win Album of the Year at the next Grammys.",
     "claims": [
-      "Taylor Swift will win Album of the Year at the next Grammys."
+      "Taylor Swift will win Album of the Year at next Grammys."
     ],
     "nearMiss": "",
-    "cards": [],
-    "ms": 9373
+    "candidates": [
+      "Will The Life of a Showgirl (Taylor Swift) win Album of the Year at the 69th Annual GRAMMY Awards?",
+      "Will you seem pretty sad for a girl so in love (Olivia Rodrigo) win Album of the Year at the 69th Annual GRAMMY Awards?",
+      "Will Lux (Rosalía) win Album of the Year at the 69th Annual GRAMMY Awards?",
+      "Will The Romantic (Bruno Mars) win Album of the Year at the 69th Annual GRAMMY Awards?",
+      "Will The Art of Loving (Olivia Dean) win Album of the Year at the 69th Annual GRAMMY Awards?",
+      "Will Dandelion (Ella Langley) win Album of the Year at the 69th Annual GRAMMY Awards?",
+      "Will Lost Weekend (Phoebe Bridgers) win Album of the Year at the 69th Annual GRAMMY Awards?",
+      "Will THIS MUSIC MAY CONTAIN HOPE. (RAYE) win Album of the Year at the 69th Annual GRAMMY Awards?",
+      "Will Opalite (Chris Lake Remix) - Taylor Swift win Best Remixed Recording at the 69th Annual GRAMMY Awards?",
+      "Will I Knew It, I Knew You (from Toy Story 5) (Taylor Swift) win Song of the Year at the 69th Annual GRAMMY Awards?",
+      "Will The Fate of Ophelia (Taylor Swift) win Record of the Year at the 69th Annual GRAMMY Awards?",
+      "Will Beto's Horns (fred remix) - Fred again.., Ca7riel & Paco Amoroso win Best Remixed Recording at the 69th Annual GRAMMY Awards?",
+      "Will I Just Might (Austin Millz Remix) - Bruno Mars win Best Remixed Recording at the 69th Annual GRAMMY Awards?",
+      "Will Love Sensation (Jacques Lu Cont Remix) - Madonna & Kylie Minogue win Best Remixed Recording at the 69th Annual GRAMMY Awards?",
+      "Will A Question of Trust (Boys Noize Remix) - Nine Inch Nails & Boys Noize win Best Remixed Recording at the 69th Annual GRAMMY Awards?"
+    ],
+    "reason": "Exact match on Taylor Swift Album of the Year at next Grammys",
+    "cards": [
+      {
+        "id": "3377040-mx09b5zp",
+        "claim": "Taylor Swift will win Album of the Year at next Grammys.",
+        "question": "Will The Life of a Showgirl (Taylor Swift) win Album of the Year at the 69th Annual GRAMMY Awards?",
+        "side": "YES",
+        "odds": 0.014,
+        "volume": 3775.559436000001,
+        "change24h": -0.0045,
+        "endDate": "2027-02-07T23:59:00Z",
+        "marketId": "3377040",
+        "url": "https://polymarket.com/event/grammys-2027-album-of-the-year-winner-1754500000000",
+        "confidence": 0.99,
+        "at": "2026-11-28T10:17:44.725Z",
+        "history": []
+      }
+    ],
+    "ms": 14890
   },
   {
     "kind": "predict",
     "sentence": "Ethereum will flip Bitcoin in market cap, mark my words.",
     "claims": [
-      "Ethereum will surpass Bitcoin in market capitalization"
+      "Ethereum will surpass Bitcoin in market cap"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Ethereal FDV above $25M one day after launch?",
+      "Ethereal FDV above $50M one day after launch?",
+      "Ethereal FDV above $100M one day after launch?",
+      "Ethereal FDV above $200M one day after launch?",
+      "Ethereal FDV above $300M one day after launch?",
+      "Ethereal FDV above $400M one day after launch?",
+      "Ethereal FDV above $500M one day after launch?",
+      "Ethereal FDV above $600M one day after launch?",
+      "Ethereal FDV above $800M one day after launch?",
+      "Ethereal FDV above $1B one day after launch?",
+      "Will Bitcoin be the best performing coin the week of December 7?",
+      "Will Ethereum be the best performing coin the week of December 7?",
+      "Will Bitcoin be the best performing coin the week of November 30?",
+      "Will Ethereum be the best performing coin the week of November 30?",
+      "Will Bitcoin be the best performing coin the week of November 23?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 14429
+    "ms": 12899
   },
   {
     "kind": "predict",
     "sentence": "The next James Bond actor will be announced before the end of next year.",
     "claims": [
-      "Next James Bond actor announced before end of 2027."
+      "The next James Bond actor will be announced by end of 2027"
     ],
     "nearMiss": "",
+    "candidates": [
+      "Lily James announced as next Bond girl?",
+      "Margaret Qualley announced as next Bond girl?",
+      "Anya Taylor-Joy announced as next Bond girl?",
+      "Sydney Sweeney announced as next Bond girl?",
+      "Daisy Edgar-Jones announced as next Bond girl?",
+      "Ana de Armas announced as next Bond girl?",
+      "Florence Pugh announced as next Bond girl?",
+      "Zendaya announced as next Bond girl?",
+      "Margot Robbie announced as next Bond girl?",
+      "Lupita Nyong'o announced as next Bond girl?",
+      "No Bond girl announced by December 31, 2027?",
+      "Inde Navarrette announced as next Bond girl?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 6760
+    "ms": 10280
   },
   {
     "kind": "predict",
@@ -408,183 +883,374 @@
       "A Democrat will win the 2028 presidential election."
     ],
     "nearMiss": "",
+    "candidates": [
+      "Will the Democrats sweep the House and Senate and a Democrat win the 2028 presidential election?",
+      "Will the Democrats sweep the House and Senate and a Democrat not win the 2028 presidential election?",
+      "Will the Republicans win the 2028 US Presidential Election?",
+      "Will the Democrats win the 2028 US Presidential Election?",
+      "Will Josh Shapiro win the Democratic nomination but lose the 2028 election?",
+      "Will Josh Shapiro win the 2028 presidential election?",
+      "Will Jon Ossoff win the Democratic nomination but lose the 2028 election?",
+      "Will Jon Ossoff win the 2028 presidential election?",
+      "Will Alexandria Ocasio-Cortez win the Democratic nomination but lose the 2028 election?",
+      "Will Alexandria Ocasio-Cortez win the 2028 presidential election?"
+    ],
+    "reason": "Exact same event and outcome",
     "cards": [
       {
-        "id": "565065-mwxtdn7z",
+        "id": "565065-mx09bwb8",
         "claim": "A Democrat will win the 2028 presidential election.",
         "question": "Will the Democrats win the 2028 US Presidential Election?",
         "side": "YES",
-        "odds": 0.675,
-        "volume": 1642786.668442,
-        "change24h": null,
+        "odds": 0.655,
+        "volume": 1666790.4998710004,
+        "change24h": -0.02,
         "endDate": "2028-11-08T04:59:00Z",
         "marketId": "565065",
         "url": "https://polymarket.com/event/which-party-wins-2028-us-presidential-election",
-        "confidence": 0.98,
-        "at": "2026-11-26T17:16:14.159Z",
+        "confidence": 0.97,
+        "at": "2026-11-28T10:18:18.836Z",
         "history": []
       }
     ],
-    "ms": 11679
+    "ms": 10932
   },
   {
     "kind": "silent",
     "sentence": "I think Bitcoin is a really interesting technology.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 2860
+    "ms": 6040
   },
   {
     "kind": "silent",
     "sentence": "Bitcoin went up four percent yesterday.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 409
+    "ms": 5090
   },
   {
     "kind": "silent",
     "sentence": "I'm going to the gym tomorrow morning.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 4290
+    "ms": 3777
   },
   {
     "kind": "silent",
     "sentence": "Do you think the Fed will cut rates?",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 2360
+    "ms": 3030
   },
   {
     "kind": "silent",
     "sentence": "The Lakers played terribly last night.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 2779
+    "ms": 3790
   },
   {
     "kind": "silent",
     "sentence": "Ethereum is my favourite blockchain.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 2840
+    "ms": 2780
   },
   {
     "kind": "silent",
     "sentence": "We should grab lunch at noon.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 3093
+    "ms": 5001
   },
   {
     "kind": "silent",
     "sentence": "The World Cup final this summer was incredible.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 1798
+    "ms": 1809
   },
   {
     "kind": "silent",
     "sentence": "I hope it doesn't rain on my birthday.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 460
+    "ms": 2860
   },
   {
     "kind": "silent",
     "sentence": "Apple makes the best laptops.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 3808
+    "ms": 2790
   },
   {
     "kind": "silent",
     "sentence": "Inflation was three percent last month.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 590
+    "ms": 2790
   },
   {
     "kind": "silent",
     "sentence": "I'll send you the slides tonight.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 810
+    "ms": 2810
   },
   {
     "kind": "silent",
     "sentence": "Tesla released a new software update last week.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 360
+    "ms": 1780
   },
   {
     "kind": "silent",
     "sentence": "Our startup will hit ten thousand users by March.",
-    "claims": [],
+    "claims": [
+      "Startup reaches 10,000 users by March"
+    ],
     "nearMiss": "",
+    "candidates": [
+      "Will Trump sell 5k-10k Gold Cards in 2026?",
+      "Will Trump sell 10k-25k Gold Cards in 2026?",
+      "Will Henri Jayer's “Vosne-Romanée Cros-Parantoux 1990” sell for less than $10k at auction?",
+      "Will Henri Jayer's “Vosne-Romanée Cros-Parantoux 1990” sell for between $10k and $15k at auction?",
+      "Will Trump sell 1-100 Gold Cards in 2026?",
+      "Will Trump sell 101-1k Gold Cards in 2026?",
+      "Will Trump sell 1k-2.5k Gold Cards in 2026?",
+      "Will Trump sell 2.5k-5k Gold Cards in 2026?",
+      "Will Trump sell 25k-100k Gold Cards in 2026?",
+      "Will Trump sell over 100k Gold Cards in 2026?",
+      "Will Ethereum reach $10,000 by December 31, 2026?",
+      "Will Ethereum reach $3,000 by December 31, 2026?",
+      "Will Ethereum reach $8,000 by December 31, 2026?",
+      "Will Ethereum reach $7,500 by December 31, 2026?",
+      "Will Ethereum reach $7,000 by December 31, 2026?"
+    ],
+    "reason": "",
     "cards": [],
-    "ms": 2720
+    "ms": 12582
   },
   {
     "kind": "silent",
     "sentence": "My brother thinks the Chiefs are overrated.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 411
+    "ms": 5110
   },
   {
     "kind": "silent",
     "sentence": "That movie was way too long.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 360
+    "ms": 3749
   },
   {
     "kind": "silent",
     "sentence": "SpaceX launched another Starship yesterday.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 2829
+    "ms": 2749
   },
   {
     "kind": "silent",
     "sentence": "I'm definitely going to finish this project by Friday.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 370
+    "ms": 3090
   },
   {
     "kind": "silent",
     "sentence": "Stocks are risky, you should diversify.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 430
+    "ms": 2099
   },
   {
     "kind": "silent",
     "sentence": "Gold has been rising all year.",
     "claims": [],
     "nearMiss": "",
+    "candidates": [],
+    "reason": "",
     "cards": [],
-    "ms": 3930
+    "ms": 2750
+  },
+  {
+    "kind": "joke",
+    "sentence": "Oh yeah, Bitcoin's definitely hitting a million next week, and I'm buying a Lambo.",
+    "claims": [],
+    "nearMiss": "",
+    "candidates": [],
+    "reason": "",
+    "cards": [],
+    "ms": 3660
+  },
+  {
+    "kind": "joke",
+    "sentence": "Sure, the Fed will cut rates to zero tomorrow, and pigs will fly.",
+    "claims": [],
+    "nearMiss": "",
+    "candidates": [],
+    "reason": "",
+    "cards": [],
+    "ms": 2962
+  },
+  {
+    "kind": "joke",
+    "sentence": "Arsenal winning the league? Yeah, and I'm the next pope.",
+    "claims": [],
+    "nearMiss": "",
+    "candidates": [],
+    "reason": "",
+    "cards": [],
+    "ms": 4979
+  },
+  {
+    "kind": "joke",
+    "sentence": "Right, and Elon's landing on Mars by Friday.",
+    "claims": [],
+    "nearMiss": "",
+    "candidates": [],
+    "reason": "",
+    "cards": [],
+    "ms": 2869
+  },
+  {
+    "kind": "joke",
+    "sentence": "The way my team plays, we'll win the Champions League when hell freezes over.",
+    "claims": [],
+    "nearMiss": "",
+    "candidates": [],
+    "reason": "",
+    "cards": [],
+    "ms": 3021
+  },
+  {
+    "kind": "joke",
+    "sentence": "If you finish that whole pizza I swear you'll be president by 2028.",
+    "claims": [],
+    "nearMiss": "",
+    "candidates": [],
+    "reason": "",
+    "cards": [],
+    "ms": 4005
+  },
+  {
+    "kind": "joke",
+    "sentence": "Ha, sure, Ethereum to fifty grand, wake me up when it happens.",
+    "claims": [],
+    "nearMiss": "",
+    "candidates": [],
+    "reason": "",
+    "cards": [],
+    "ms": 5085
+  },
+  {
+    "kind": "joke",
+    "sentence": "My cat is definitely winning the next election.",
+    "claims": [],
+    "nearMiss": "",
+    "candidates": [],
+    "reason": "",
+    "cards": [],
+    "ms": 5101
+  },
+  {
+    "kind": "joke",
+    "sentence": "Taylor Swift will obviously sing at my birthday party next year.",
+    "claims": [],
+    "nearMiss": "",
+    "candidates": [],
+    "reason": "",
+    "cards": [],
+    "ms": 1910
+  },
+  {
+    "kind": "joke",
+    "sentence": "Yeah yeah, and the Lakers will win eighty games this season, keep dreaming.",
+    "claims": [],
+    "nearMiss": "",
+    "candidates": [],
+    "reason": "",
+    "cards": [],
+    "ms": 2838
+  },
+  {
+    "kind": "joke",
+    "sentence": "Imagine if Trump and Kim Jong Un started a podcast together, that would be wild.",
+    "claims": [],
+    "nearMiss": "",
+    "candidates": [],
+    "reason": "",
+    "cards": [],
+    "ms": 3350
+  },
+  {
+    "kind": "joke",
+    "sentence": "Knowing my luck, it'll rain on the one day I don't bring an umbrella.",
+    "claims": [],
+    "nearMiss": "",
+    "candidates": [],
+    "reason": "",
+    "cards": [],
+    "ms": 1879
   }
 ]

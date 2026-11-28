@@ -1,7 +1,9 @@
 // Priced In on Even G2.
 //
 // Glasses controls (temple touchpad or R1 ring):
-//   tap         on a card: paper bet on the claim · on the listening screen: pause/resume
+//   tap         on a card: paper bet on the claim · on the listening screen:
+//               listen for 30 seconds (tap again to stop early). With "Keep
+//               listening all the time" on, tap pauses and resumes instead.
 //   hold        on a card: share it to Telegram
 //   swipe down  older card, then back to the listening screen
 //   swipe up    newer card
@@ -10,19 +12,36 @@
 
 import { waitForEvenAppBridge, OsEventTypeList, ImuReportPace } from '@evenrealities/even_hub_sdk'
 import type { Card } from '../../shared/card.ts'
-import { pct } from '../../shared/format.ts'
+import { LISTEN_SECONDS, pct } from '../../shared/format.ts'
 import { GlassScreen } from './glass/screen.ts'
 import { calibrate, NodDetector, type Calibration, type Sample } from '../../shared/nod.ts'
 import { Link, type ServerMessage } from './link.ts'
-import { mountUi, setHeard, setNodText, setPositions, setSetup, setStatus, showCard, toast } from './ui.ts'
+import { mountUi, setAlwaysOn, setHeard, setNodText, setPositions, setSetup, setStatus, showCard, toast } from './ui.ts'
 
 const SERVER = ((import.meta.env.VITE_SERVER_URL as string | undefined) || 'http://localhost:8787').replace(/\/$/, '')
 const NOD_KEY = 'priced-in.nod'
+const ALWAYS_KEY = 'priced-in.always-on'
+
+/**
+ * Tap-to-listen is the default: the mic is on only for LISTEN_SECONDS after a
+ * tap, then turns itself off, so the people around the wearer are not being
+ * listened to all the time. "Keep listening all the time" is an opt-in.
+ */
+function loadAlwaysOn(): boolean {
+  if (new URLSearchParams(location.search).get('listen') === 'always') return true
+  try {
+    return localStorage.getItem(ALWAYS_KEY) === '1'
+  } catch {
+    return false
+  }
+}
 
 // ---------- state ----------
 const cards: Card[] = []
 let index = -1 // -1: listening screen, otherwise the card shown
-let paused = false
+let alwaysOn = loadAlwaysOn()
+let paused = !alwaysOn // in tap-to-listen mode the mic starts off
+let listenUntil = 0
 let confirmUntil = 0
 let heard: string[] = []
 let nod: NodDetector | null = null
@@ -43,7 +62,17 @@ mountUi({
   },
   onCalibrate: () => startCalibration(),
   onTogglePause: () => setPaused(!paused),
+  onAlwaysOn: (on) => {
+    alwaysOn = on
+    try {
+      localStorage.setItem(ALWAYS_KEY, on ? '1' : '0')
+    } catch {
+      /* keep it for this session only */
+    }
+    void setPaused(!on)
+  },
 })
+setAlwaysOn(alwaysOn)
 
 // ---------- server ----------
 const link = new Link(SERVER, onServer, (up) => {
@@ -125,7 +154,21 @@ try {
   console.error(err)
   toast(`Glasses screen: ${(err as Error).message}`, 'error')
 }
-if (!(await bridge.audioControl(true))) toast('The glasses did not turn the microphone on.', 'error')
+if (alwaysOn && !(await bridge.audioControl(true))) toast('The glasses did not turn the microphone on.', 'error')
+
+/** Seconds left in the listening window; null when always listening, 0 when the mic is off. */
+function secondsLeft(): number | null {
+  if (alwaysOn) return null
+  if (paused) return 0
+  return Math.max(0, Math.ceil((listenUntil - Date.now()) / 1000))
+}
+
+// In tap-to-listen mode, count the window down and turn the mic off at zero.
+window.setInterval(() => {
+  if (alwaysOn || paused) return
+  if (Date.now() >= listenUntil) void setPaused(true)
+  else if (index === -1) render()
+}, 1000)
 
 /** Shows whatever the state says: a confirmation, a card, or the listening screen. */
 function render() {
@@ -133,7 +176,7 @@ function render() {
   if (Date.now() < confirmUntil) return
   if (calibrating) return screen.show({ kind: 'calibrate' })
   if (index >= 0 && cards[index]) return screen.show({ kind: 'card', card: cards[index], index, total: cards.length })
-  screen.show({ kind: 'listening', paused, heard: heard[heard.length - 1] ?? '', cards: cards.length })
+  screen.show({ kind: 'listening', paused, heard: heard[heard.length - 1] ?? '', cards: cards.length, secondsLeft: secondsLeft() })
 }
 
 /** A short line on the glasses for a few seconds. */
@@ -166,6 +209,7 @@ function share(card: Card) {
 async function setPaused(value: boolean) {
   if (!ready) return
   paused = value
+  if (!paused) listenUntil = Date.now() + LISTEN_SECONDS * 1000
   await bridge.audioControl(!paused)
   if (paused) link.send({ type: 'flush' })
   setStatus(link.up ? (paused ? 'paused' : 'listening') : 'offline')
@@ -286,5 +330,5 @@ window.addEventListener('beforeunload', cleanup)
 // ---------- start ----------
 loadNod()
 if (nod) await bridge.imuControl(true, ImuReportPace.P100)
-setStatus(link.up ? 'listening' : 'connecting')
+setStatus(link.up ? (paused ? 'paused' : 'listening') : 'connecting')
 render()

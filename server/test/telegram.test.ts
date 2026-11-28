@@ -166,3 +166,13 @@ test('the glasses text lines fit: claim on two lines, details and controls on on
 	assert.match(listeningScreenText(true, '', 0).hint, /tap: listen/);
 	assert.match(listeningScreenText(false, 'the Fed cuts', 2).claim, /Heard: "the Fed cuts"/);
 });
+
+test('tap-to-listen: the screen says the mic is off, and counts down while listening', () => {
+	const off = listeningScreenText(true, '', 0, 0);
+	assert.match(off.claim, /Mic off/);
+	assert.match(off.meta, /30 seconds/);
+	const on = listeningScreenText(false, '', 1, 12);
+	assert.match(on.meta, /12s more, then mic off/);
+	assert.match(on.hint, /tap: stop/);
+	for (const l of [off.claim, off.meta, on.meta]) assert.ok(l.length <= LINE, l);
+});

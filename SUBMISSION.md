@@ -4,39 +4,79 @@
 Priced In
 
 ## One-liner
-The world's odds on whatever you hear: Even G2 shows the prediction-market price of a claim the moment someone makes it, in the room or in your Telegram groups.
+The tool every Polymarket user wants. Polymarket in your line of sight: the moment anyone makes a prediction, in the room or in your Telegram group, Even G2 shows you what the market says it's worth.
 
 ## Tracks
 - Main: 02 · Crypto & DeFi (Polymarket)
 - Second: 01 · Messaging & News (Telegram)
 - Also entering: Best Telegram integration
 
-## The problem
-People make confident predictions all day, in meetings, on podcasts and in group chats: "Bitcoin hits 150k this year", "the Fed won't cut in December". In the moment there is no way to tell a likely call from noise without stopping the conversation, unlocking a phone and searching, so nobody checks, and nobody remembers who said what. Prediction markets already price exactly these questions with real money behind them, but they are never there when the claim is made.
+## Demo
+Video: <YouTube link>
+Code: https://github.com/GodlyDeveloper1/priced-in
 
-## Who it is for
-Anyone who listens to confident claims: investors and traders, journalists and podcast listeners, people in busy crypto or sports group chats, and anyone settling an argument with a friend.
+## The pitch
+If you trade on Polymarket, you already think in odds. Someone says "Bitcoin's hitting 150k this year" and your first thought is *what's it trading at?* Right now, answering that means breaking eye contact, unlocking your phone, opening the app and searching, so most of the time you don't. The edge is in the conversation, and the market is in your pocket.
+
+Priced In closes that gap. It listens for predictions, finds the Polymarket market that settles them, works out which side the speaker took, and puts the price in front of your eyes before they've finished their sentence. No tapping, no searching, no phone.
+
+It turns every conversation into a market feed:
+- **At dinner, on a podcast, in a meeting:** hear a call, see the odds, the 7-day trend and the volume behind it.
+- **In your Telegram groups:** the Priced In bot replies to every prediction with its price, keeps a receipt, and `/receipts` ranks who's actually been right. Your loudest friend finally has a track record.
+- **When you agree (or don't):** tap or nod for a paper bet on that side, or hold to share the card to your group. One gesture from hearing a take to having a position on it.
+
+This is the tool every Polymarket user wants, because it solves two problems they all have: noticing the markets that matter to the people around them, and keeping score of the calls they hear. Priced In does both without you lifting a finger.
+
+## Who it's for
+Polymarket traders first: people who want to know the price of every bold claim they hear, and who live in crypto, sports and politics group chats where those claims fly all day. Then everyone who's ever said "I bet you're wrong": journalists, podcast listeners, fantasy-league rivals, and any group chat that needs a referee.
+
+## Everything Polymarket prices
+Not just crypto. In testing it priced the Fed, recessions, ceasefires, the 2028 election, the Premier League, the Champions League, the Super Bowl, the NBA playoffs and the Grammys. If Polymarket has a market for it, Priced In can hear it.
 
 ## How it works
-1. The G2 microphone streams to a small server, which cuts the audio into sentences and transcribes them (Whisper).
+1. The G2 microphone streams to a small server that cuts speech into sentences and transcribes them (Whisper).
 2. A language model picks out claims about the future that a market could settle, and ignores the past, opinions, questions and personal plans.
-3. Polymarket's public search returns candidate markets; a second model call judges which one settles the exact claim and whether the claim is the YES or NO side.
-4. Only a confident match becomes a card. A wrong card is worse than no card, so it stays quiet when unsure.
-5. On the glasses: the claim, the market's odds for it, volume and today's move. Tap (or nod) for a $10 paper bet, hold to share to Telegram, swipe through earlier cards.
+3. Polymarket's public search returns candidate markets, ranked by how well they fit the claim. A second model call judges which one settles the exact claim and whether the speaker is on YES or NO.
+4. Only a confident match becomes a card. When nothing matches, the glasses say "No market for this yet." When nobody's predicting, they stay quiet.
+5. On the glasses: a gauge with the odds, a 7-day price chart, volume, end date and who made the call. Tap or nod for a $10 paper bet, hold to share to Telegram, swipe through earlier cards.
 
-Telegram: add the Priced In bot to a group and every prediction someone types gets a reply with the odds, a receipt is kept, and the card reaches your glasses with who said it and where. `/receipts` ranks the group's calls by how the odds moved since, and marks them right or wrong when the market settles. `/price` and `/bets` too.
+## Telegram, built in from day one
+Add @pricedinbot to a group. Every prediction someone types gets a reply with the market's odds and the exact market it matched, a receipt is saved, and the card reaches your glasses showing who said it and in which chat. `/receipts` ranks the group's calls by how the odds have moved since they were made, and marks them right or wrong when the market settles. `/price <anything>` prices any sentence on demand, and `/bets` lists paper bets placed from the glasses.
+
+## Proof it works
+We ran 62 sentences through the same pipeline the glasses use: 30 predictions, 20 sentences that must get no card (past facts, opinions, plans, questions), and 12 jokes and sarcastic lines that sound like predictions.
+- **20 of 20** non-predictions left alone.
+- **12 of 12** jokes and sarcasm left alone.
+- **10 of 30** predictions priced.
+- **0** wrong cards.
+
+Most of the 20 silences are claims Polymarket simply has no market for (Messi at the 2030 World Cup, an Anthropic IPO). We publish every match and every miss in `eval/ACCURACY.md`, because a trader should be able to trust the number in front of their eyes.
 
 ## Read and write
-Reading needs no input at all: the card appears when the claim is made. Writing is one action: a tap, a ring press or a nod for a paper bet, a hold to share.
+Reading is one tap: tap to listen for 30 seconds, and the card appears the moment a claim is made. Writing is one gesture: a tap, a ring press or a nod for a paper bet, a hold to share.
 
 ## Safety
-Read-only market data and paper bets only: no wallet, no orders, no user funds, no advice. Audio is never stored. The Telegram bot works only in groups it was added to and explains itself on /start.
+Read-only market data and paper bets only: no wallet, no orders, no user funds, no advice. The microphone is off by default and listens only for 30 seconds after a tap. Audio is never stored. The Telegram bot only works in groups it has been added to, and explains itself on /start.
 
-## Accuracy
-A 50-sentence test (30 predictions, 20 sentences that must get no card) runs through the same pipeline. Result: quiet on 20 of 20 non-predictions, a card on 12 of 30 predictions, and no wrong cards. Most of the 18 silences are claims Polymarket has no market for. Every match and every miss is in eval/ACCURACY.md.
+## Real-world questions, answered in the build
+Four real-life moments worth designing for, and what Priced In now does about each.
+
+**"Sarcasm or a joke that sounds like a prediction."** The claim step now asks of every sentence: would the speaker actually bet on this? Sarcasm, teasing, absurd exaggeration and hypotheticals ("yeah right", "and I'm the next pope", "imagine if") are dropped, and when unsure it stays quiet, because odds on a joke are worse than a missed claim. We added 12 joking and sarcastic sentences to the public test set, like "My cat is definitely winning the next election": **all 12 stayed quiet**, and real predictions still get through. Tone of voice is lost in transcription, so a perfectly deadpan joke can still slip through; we say so.
+
+**"The people around you, who didn't agree to be listened to."** The microphone is now off by default. One tap listens for 30 seconds, with a countdown ring on the glasses, then the mic turns itself off and the screen says "Mic off". Always-on listening is an opt-in switch on the phone. Audio is never stored; only the text of what was heard is kept briefly for context. In Telegram, everyone in the group can see the bot and what it does.
+
+**"Places where Polymarket isn't available."** Priced In never trades on Polymarket. It reads the public prices Polymarket publishes, and every bet is paper. Next, a market-source setting so people where Polymarket isn't an option can use another source, such as Kalshi or the play-money Manifold.
+
+**"Who would use it every day, and pay for it."** Every day: prediction-market and sports traders, podcast and stream hosts (odds on what guests claim, live), and group chats that run on predictions. Paying: free for one person; a group plan for receipts, season leaderboards and stats; and a creator plan for hosts who want odds on screen during a show.
 
 ## Tech
-TypeScript, Even Hub SDK (from the official ASR template), Node server with WebSocket audio streaming, Groq Whisper and Llama, Polymarket Gamma API, Telegram Bot API. 31 automated tests.
+TypeScript, Even Hub SDK (from the official ASR template), Node server with WebSocket audio streaming, Groq Whisper and gpt-oss-120b, Polymarket Gamma and CLOB price-history APIs, Telegram Bot API. Head-nod detection from the G2 IMU with per-user calibration. 39 automated tests.
+
+## What's next
+- Real trades from the glasses through a Polymarket wallet, with a confirm gesture.
+- Range claims ("S&P above 7,000") priced by adding up Polymarket's price-band markets.
+- Alerts when a market you heard about moves sharply.
+- Group leaderboards across seasons, so your chat's best caller gets bragging rights.
 
 ## What existed before Nov 23
 The Even Hub SDK, CLI, simulator and ASR template; open-source packages; public APIs. All Priced In code was written during the build week, with help from an AI coding assistant (Claude).
@@ -47,40 +87,3 @@ The Even Hub SDK, CLI, simulator and ASR template; open-source packages; public 
 3. Let an app keep listening in the background with a visible indicator.
 4. A haptic cue on the R1 ring when a new card arrives.
 5. Expose speakerRole in the simulator.
-
----
-
-# Demo video script (under 3 minutes)
-
-Bright primary colours on the title cards (red, yellow, blue on white). Real voice, not robotic. Screen-record the simulator next to the phone screen and Telegram.
-
-**0:00–0:15 · The hook**
-Title card on yellow: "Someone just made a prediction. Is it true?"
-Voice: "People make confident calls all day. Bitcoin's hitting 150k. The Fed won't cut. You never know in the moment if it's likely, or noise."
-
-**0:15–0:30 · What it is**
-Title card on blue: "Priced In."
-Voice: "Priced In puts the world's odds on whatever you hear, right on your Even G2."
-
-**0:30–1:15 · Live demo: speech**
-Simulator recording. Say out loud: "Bitcoin is going to hit 150k by the end of the year."
-The card appears: MARKET SAYS 7%.
-Voice: "Thousands of people with four million dollars on the line say: seven percent. I didn't touch anything."
-Tap: "Paper YES $10" confirms on the glasses. Hold: the card lands in Telegram.
-
-**1:15–1:30 · It stays quiet**
-Say: "Bitcoin went up four percent yesterday." Nothing appears.
-Voice: "Facts about the past, opinions, small talk: it stays quiet. A wrong card is worse than none."
-
-**1:30–2:20 · Telegram**
-Telegram group on screen. Friend types: "ETH is going to 10k by the end of 2027."
-The bot replies with the odds. On the glasses: "@ada in Crypto Chat … MARKET SAYS 12%".
-Type /receipts: the ranked list of calls.
-Voice: "Your group's predictions, priced and kept. When the market settles, everyone sees who called it."
-
-**2:20–2:45 · How it's built and proven**
-Quick cuts: the pipeline diagram from the README, the accuracy report numbers, "31 tests".
-Voice: "Whisper hears it, a model finds the claim, Polymarket prices it, a judge checks the match. And we publish where it gets it wrong."
-
-**2:45–3:00 · Close**
-Title card on red: "Priced In. Fact-checking the future, as it's being said."

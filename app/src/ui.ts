@@ -15,6 +15,7 @@ export interface UiHandlers {
   onSay(text: string): void
   onCalibrate(): void
   onTogglePause(): void
+  onAlwaysOn(on: boolean): void
 }
 
 let handlers: UiHandlers
@@ -57,6 +58,8 @@ export function mountUi(h: UiHandlers) {
         <p id="setup-text" class="quiet">Checking the server…</p>
         <button id="calibrate" type="button" class="ghost">Teach it your nod</button>
         <p id="nod-text" class="quiet">Nod to bet: off. Teach it once, then a nod on a card places the paper bet.</p>
+        <label class="toggle"><input id="always" type="checkbox" /> Keep listening all the time</label>
+        <p class="quiet">Off by default: the mic turns on only for 30 seconds after you tap the glasses, so the people around you are not listened to all day. No audio is ever stored.</p>
       </section>
 
       <div id="toast" class="toast" role="status" hidden></div>
@@ -66,6 +69,7 @@ export function mountUi(h: UiHandlers) {
 
   $('#status').addEventListener('click', () => handlers.onTogglePause())
   $('#calibrate').addEventListener('click', () => handlers.onCalibrate())
+  $<HTMLInputElement>('#always').addEventListener('change', (e) => handlers.onAlwaysOn((e.target as HTMLInputElement).checked))
   $<HTMLFormElement>('#say').addEventListener('submit', (e) => {
     e.preventDefault()
     const input = $<HTMLInputElement>('#say-text')
@@ -84,10 +88,10 @@ export function setStatus(kind: Status) {
   el.textContent = {
     connecting: 'Connecting',
     listening: 'Listening',
-    paused: 'Paused',
+    paused: 'Mic off',
     offline: 'Server offline',
   }[kind]
-  el.setAttribute('aria-label', kind === 'listening' ? 'Listening. Tap to pause.' : kind === 'paused' ? 'Paused. Tap to listen.' : el.textContent!)
+  el.setAttribute('aria-label', kind === 'listening' ? 'Listening. Tap to pause.' : kind === 'paused' ? 'Mic off. Tap to listen.' : el.textContent!)
 }
 
 export function showCard(card: Card | null) {
@@ -151,6 +155,10 @@ export function setSetup(missing: string[], telegram: boolean, bot = telegram) {
   $('#setup-text').textContent = parts.join(' ')
 }
 
+export function setAlwaysOn(on: boolean) {
+  $<HTMLInputElement>('#always').checked = on
+}
+
 export function setNodText(text: string) {
   $('#nod-text').textContent = text
 }
@@ -188,6 +196,8 @@ function injectStyles() {
 
     .status { border: 2px solid var(--black); background: var(--white); border-radius: 999px; padding: 6px 14px; font-weight: 600; }
     .status[data-kind="listening"] { background: var(--yellow); }
+    .toggle { display: flex; gap: 10px; align-items: center; margin-top: 18px; font-weight: 700; }
+    .toggle input { width: 22px; height: 22px; accent-color: var(--blue); }
     .status[data-kind="paused"] { background: var(--white); }
     .status[data-kind="offline"] { background: var(--red); color: var(--white); border-color: var(--red); }
 

@@ -263,3 +263,17 @@ test('in a big event, the market the claim names is ranked first, not cut off', 
 	assert.equal(rankByQuery(markets, 'Chiefs Super Bowl 2027')[0].question, 'Will the Kansas City Chiefs win the 2027 NFL League Championship?');
 	assert.equal(rankByQuery(markets, 'nothing matches')[0].id, '0', 'with no matches the original order is kept');
 });
+
+test('a claim the model marks as not meant (sarcasm, a joke) is dropped', async () => {
+	let searched = 0;
+	const cards = await price('Sure, Bitcoin hits a million next week, and pigs will fly.', {
+		chat: async () => ({ claims: [{ claim: 'Bitcoin reaches $1M next week', queries: ['Bitcoin reach 1000000'], sincere: false }] }),
+		search: async () => {
+			searched++;
+			return [];
+		},
+		minConfidence: 0.7,
+	});
+	assert.deepEqual(cards, []);
+	assert.equal(searched, 0);
+});
